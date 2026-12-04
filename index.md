@@ -58,6 +58,7 @@ featured_image: /assets/images/board_history.png
     </div>
     </div>
   </div>
+  <a class="lp-logos-join" href="mailto:martin.dilger@axoniq.io?subject=Join%20the%20%22Companies%20doing%20awesome%20things%22%20list&body=Hi%20Martin%2C%0A%0Awe%27d%20like%20to%20join%20the%20list%20of%20companies%20doing%20awesome%20things.%0A%0ACompany%3A%20%0AWebsite%3A%20%0ALogo%20(SVG%20or%20PNG)%3A%20attached%0A%0AThanks!">Using EM-Studio and want to join this awesome list?</a>
 </section>
 
 <section class="lp-catalog-strip">

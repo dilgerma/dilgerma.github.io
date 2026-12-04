@@ -4047,3 +4047,6 @@ img.cs-fig {
   .lp-hero-compact .lp-hero-sovereign { margin-bottom: 32px; }
   .lp-hero-compact .lp-hero-community-badge { margin-top: 30px; }
 }
+
+.lp-logos-join { display: block; text-align: center; margin-top: 14px; font-size: 0.7rem; color: #8a90a6; text-decoration: none; opacity: 0.8; }
+.lp-logos-join:hover { color: #aab0c4; text-decoration: underline; opacity: 1; }
