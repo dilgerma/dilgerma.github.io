@@ -48,6 +48,8 @@ featured_image: /assets/images/board_history.png
       <div class="lp-logos-item lp-logo-light"><img src="{{ '/assets/images/customers/whitespace.png' | relative_url }}" alt="Whitespace Work Software" loading="lazy"></div>
       <div class="lp-logos-item lp-logo-square"><img src="{{ '/assets/images/customers/nebulit.png' | relative_url }}" alt="Nebulit" loading="lazy"></div>
       <div class="lp-logos-item"><img src="{{ '/assets/images/customers/adaptech.png' | relative_url }}" alt="Adaptech Group" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-tall"><a href="https://showandtally.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/showandtally.png' | relative_url }}" alt="Show and Tally" loading="lazy"></a></div>
+      <div class="lp-logos-item"><a href="https://www.evntd.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/evntd.png' | relative_url }}" alt="Evntd" loading="lazy"></a></div>
     </div>
     <div class="lp-logos-group" aria-hidden="true">
       <div class="lp-logos-item"><img src="{{ '/assets/images/customers/dccs.svg' | relative_url }}" alt="DCCS" loading="lazy"></div>
@@ -55,6 +57,8 @@ featured_image: /assets/images/board_history.png
       <div class="lp-logos-item lp-logo-light"><img src="{{ '/assets/images/customers/whitespace.png' | relative_url }}" alt="Whitespace Work Software" loading="lazy"></div>
       <div class="lp-logos-item lp-logo-square"><img src="{{ '/assets/images/customers/nebulit.png' | relative_url }}" alt="Nebulit" loading="lazy"></div>
       <div class="lp-logos-item"><img src="{{ '/assets/images/customers/adaptech.png' | relative_url }}" alt="Adaptech Group" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-tall"><a href="https://showandtally.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/showandtally.png' | relative_url }}" alt="Show and Tally" loading="lazy"></a></div>
+      <div class="lp-logos-item"><a href="https://www.evntd.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/evntd.png' | relative_url }}" alt="Evntd" loading="lazy"></a></div>
     </div>
     </div>
   </div>

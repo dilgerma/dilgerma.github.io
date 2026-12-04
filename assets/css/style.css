@@ -4050,3 +4050,8 @@ img.cs-fig {
 
 .lp-logos-join { display: block; text-align: center; margin-top: 14px; font-size: 0.7rem; color: #8a90a6; text-decoration: none; opacity: 0.8; }
 .lp-logos-join:hover { color: #aab0c4; text-decoration: underline; opacity: 1; }
+
+/* additional customer logos */
+.lp-logos-item a { display: inline-flex; align-items: center; }
+.lp-logos-item.lp-logo-tall { height: 60px; }
+.lp-logos-item.lp-logo-tall img { height: 56px; max-width: 120px; }
