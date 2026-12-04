@@ -26,7 +26,7 @@ featured_image: /assets/images/board_history.png
     </div>
   </div>
   <div class="lp-hero-inner">
-    <span class="lp-badge">AI-Enabled Software Design</span>
+    <span class="lp-badge">Design Software You Can Still Change in Five Years</span>
     <h1>Your Digital Place for Business, Engineering, and AI to <span class="lp-hero-highlight">Collaborate</span></h1>
     <p>Event Modeling aligns business, engineering, and AI agents on a single visual specification — from first discovery workshop to running production code.</p>
     <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>

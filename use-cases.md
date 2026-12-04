@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Event Modeling Use Cases - AI-Enabled Software Design
+title: Event Modeling Use Cases - Design Software You Can Still Change in Five Years
 description: Real use cases showing how Event Modeling and AI agents solve concrete engineering problems — from UX discovery to domain modeling workshops.
 keywords: event modeling use cases, AI agents, UX documentation, domain discovery, Claude Code
 author: Martin Dilger
