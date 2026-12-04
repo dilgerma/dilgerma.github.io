@@ -4040,10 +4040,10 @@ img.cs-fig {
 
 /* Compact hero on the landing page: keep the logo strip above the fold (desktop) */
 @media (min-width: 769px) {
-  .lp-hero-compact { padding: 52px 24px 36px; }
-  .lp-hero-compact h1 { font-size: 3.1rem; margin-bottom: 20px; }
-  .lp-hero-compact .lp-badge { margin-bottom: 22px; }
-  .lp-hero-compact p { font-size: 1.15rem; line-height: 1.55; margin-bottom: 26px; }
-  .lp-hero-compact .lp-hero-sovereign { margin-bottom: 26px; }
-  .lp-hero-compact .lp-hero-community-badge { margin-top: 24px; }
+  .lp-hero-compact { padding: 60px 24px 44px; }
+  .lp-hero-compact h1 { font-size: 3.25rem; margin-bottom: 22px; }
+  .lp-hero-compact .lp-badge { margin-bottom: 26px; }
+  .lp-hero-compact p { font-size: 1.2rem; line-height: 1.6; margin-bottom: 32px; }
+  .lp-hero-compact .lp-hero-sovereign { margin-bottom: 32px; }
+  .lp-hero-compact .lp-hero-community-badge { margin-top: 30px; }
 }
