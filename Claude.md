@@ -33,3 +33,8 @@ To add new videos from the YouTube channel (https://www.youtube.com/@nebulit/vid
 ```
 
 4. Don't invent descriptions - titles only, unless a description is provided.
+
+## Branding / Contact
+
+This repo has nothing to do with Axoniq - it is all Nebulit. Never use Axoniq email addresses or branding here.
+The contact email is always info@nebulit.de.
