@@ -4022,6 +4022,16 @@ img.cs-fig {
 
 .lp-catalog-strip { background: #f3f1ec; padding: 32px 24px; text-align: center; }
 .lp-catalog-strip .lp-hero-catalog-teaser { margin-top: 0; }
+.lp-catalog-strip .lp-btn-secondary {
+  background: #fff;
+  color: #1e2235;
+  border: 1.5px solid #d8d6d2;
+}
+.lp-catalog-strip .lp-btn-secondary:hover {
+  background: #fff;
+  border-color: #ff5d17;
+  color: #ff5d17;
+}
 .lp-logos-title { font-size: 0.65rem; letter-spacing: 0.06em; margin-bottom: 10px; }
 /* logos 25% smaller */
 .lp-logos-item { height: 36px; }
