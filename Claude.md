@@ -36,5 +36,5 @@ To add new videos from the YouTube channel (https://www.youtube.com/@nebulit/vid
 
 ## Branding / Contact
 
-This repo has nothing to do with Axoniq - it is all Nebulit. Never use Axoniq email addresses or branding here.
+It's all Nebulit.
 The contact email is always info@nebulit.de.
