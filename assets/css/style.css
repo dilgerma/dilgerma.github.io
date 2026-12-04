@@ -4027,3 +4027,13 @@ img.cs-fig {
 .lp-logos-item { height: 36px; }
 .lp-logos-item img { height: 27px; max-width: 135px; }
 .lp-logo-square img { height: 33px; }
+
+/* Compact hero on the landing page: keep the logo strip above the fold (desktop) */
+@media (min-width: 769px) {
+  .lp-hero-compact { padding: 36px 24px 24px; }
+  .lp-hero-compact h1 { font-size: 2.8rem; margin-bottom: 14px; }
+  .lp-hero-compact .lp-badge { margin-bottom: 16px; }
+  .lp-hero-compact p { font-size: 1.1rem; line-height: 1.5; margin-bottom: 18px; }
+  .lp-hero-compact .lp-hero-sovereign { margin-bottom: 18px; }
+  .lp-hero-compact .lp-hero-community-badge { margin-top: 18px; }
+}

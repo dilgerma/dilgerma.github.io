@@ -7,7 +7,7 @@ author: Martin Dilger
 featured_image: /assets/images/board_history.png
 ---
 
-<section class="lp-hero">
+<section class="lp-hero lp-hero-compact">
   <div class="lp-hero-notes" aria-hidden="true">
     <div class="lp-sticky-note lp-note-event" style="top:10%; left:5%; --rot:-6deg; --rot-alt:-2deg; animation-duration:7s; animation-delay:0s;">
       <span class="lp-sticky-note-type">Event</span>Cart Created
