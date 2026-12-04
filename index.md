@@ -606,7 +606,7 @@ featured_image: /assets/images/board_history.png
       </details>
       <details class="lp-faq-item">
         <summary>Which AI is EM-Studio using?</summary>
-        <p>There is no built-in AI. You keep full control and use your trusted AI Agents.</p>
+        <p><strong>Your AI, your rules: no built-in AI, 100% yours.</strong> You keep full control and use your trusted AI Agents.</p>
       </details>
       <details class="lp-faq-item">
         <summary>Does EM-Studio have access to our systems?</summary>

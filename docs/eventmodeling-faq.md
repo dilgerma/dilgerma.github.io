@@ -192,7 +192,7 @@ The key insight: reactions to events can trigger new commands (automations) or u
 
 ### Which AI is EM-Studio using?
 
-There is no built-in AI. You keep full control and use your trusted AI Agents.
+**Your AI, your rules: no built-in AI, 100% yours.** You keep full control and use your trusted AI Agents.
 
 ### Does EM-Studio have access to our systems?
 
