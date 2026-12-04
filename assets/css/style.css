@@ -4063,3 +4063,7 @@ img.cs-fig {
   .lp-logos-track { justify-content: flex-start; }
   .lp-logos-item { margin: 0 28px; }
 }
+
+/* full-colour logo on a black background: keep colours, let the black blend into the dark banner */
+.lp-logos-item.lp-logo-color { height: 48px; }
+.lp-logos-item.lp-logo-color img, .lp-logos-item.lp-logo-color:hover img { filter: none; mix-blend-mode: screen; height: 110px; max-width: none; margin: -31px 0; opacity: 0.9; }
