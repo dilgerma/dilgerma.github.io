@@ -4055,3 +4055,11 @@ img.cs-fig {
 .lp-logos-item a { display: inline-flex; align-items: center; }
 .lp-logos-item.lp-logo-tall { height: 60px; }
 .lp-logos-item.lp-logo-tall img { height: 56px; max-width: 120px; }
+
+/* logo strip: horizontally scrollable on mobile */
+@media (max-width: 768px) {
+  .lp-logos-viewport { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .lp-logos-viewport::-webkit-scrollbar { display: none; }
+  .lp-logos-track { justify-content: flex-start; }
+  .lp-logos-item { margin: 0 28px; }
+}
