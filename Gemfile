@@ -4,6 +4,14 @@ gem "jekyll", ">= 4.2"
 gem "minima", "~> 2.5"
 gem "webrick"
 
+# No longer default gems in Ruby 3.4+, but required by Jekyll 4.2.x
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+
+# liquid 4.0.3 uses String#tainted? which was removed in Ruby 3.2+
+gem "liquid", ">= 4.0.4"
+
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
   gem "jekyll-redirect-from"

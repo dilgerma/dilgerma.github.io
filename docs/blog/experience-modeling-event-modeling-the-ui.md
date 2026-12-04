@@ -1,7 +1,7 @@
 ---
 layout: docs
 title: "Experience Modeling - Event Modeling the UI"
-description: "How do you model the UI?" is one of the most asked questions in Event Modeling. For years my answer felt like a workaround. Experience Modeling - an Event Model one level deeper - is the answer that finally feels right.
+description: "\"How do you model the UI?\" is one of the most asked questions in Event Modeling. For years my answer felt like a workaround. Experience Modeling - an Event Model one level deeper - is the answer that finally feels right."
 author: Martin Dilger
 date: 2026-11-20
 category: Event Modeling & UX

@@ -35,10 +35,35 @@ featured_image: /assets/images/board_history.png
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
     <p class="lp-hero-community-badge">Backed by the Event Modeling Community</p>
-    <div class="lp-hero-catalog-teaser">
-      <p class="lp-hero-catalog-text">Curious? Here you can see some real world examples</p>
-      <a href="https://app.eventmodelers.ai/catalog" class="lp-btn-secondary">Explore Real World Event Models</a>
+  </div>
+</section>
+
+<section class="lp-logos">
+  <p class="lp-logos-title">Companies doing awesome things</p>
+  <div class="lp-logos-viewport">
+    <div class="lp-logos-track">
+    <div class="lp-logos-group">
+      <div class="lp-logos-item"><img src="{{ '/assets/images/customers/dccs.svg' | relative_url }}" alt="DCCS" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-light"><img src="{{ '/assets/images/customers/functional-logix.svg' | relative_url }}" alt="Functional Logix" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-light"><img src="{{ '/assets/images/customers/whitespace.png' | relative_url }}" alt="Whitespace Work Software" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-square"><img src="{{ '/assets/images/customers/nebulit.png' | relative_url }}" alt="Nebulit" loading="lazy"></div>
+      <div class="lp-logos-item"><img src="{{ '/assets/images/customers/adaptech.png' | relative_url }}" alt="Adaptech Group" loading="lazy"></div>
     </div>
+    <div class="lp-logos-group" aria-hidden="true">
+      <div class="lp-logos-item"><img src="{{ '/assets/images/customers/dccs.svg' | relative_url }}" alt="DCCS" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-light"><img src="{{ '/assets/images/customers/functional-logix.svg' | relative_url }}" alt="Functional Logix" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-light"><img src="{{ '/assets/images/customers/whitespace.png' | relative_url }}" alt="Whitespace Work Software" loading="lazy"></div>
+      <div class="lp-logos-item lp-logo-square"><img src="{{ '/assets/images/customers/nebulit.png' | relative_url }}" alt="Nebulit" loading="lazy"></div>
+      <div class="lp-logos-item"><img src="{{ '/assets/images/customers/adaptech.png' | relative_url }}" alt="Adaptech Group" loading="lazy"></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="lp-catalog-strip">
+  <div class="lp-hero-catalog-teaser">
+    <p class="lp-hero-catalog-text">Curious? Here you can see some real world examples</p>
+    <a href="https://app.eventmodelers.ai/catalog" class="lp-btn-secondary">Explore Real World Event Models</a>
   </div>
 </section>
 
