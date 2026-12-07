@@ -11,11 +11,98 @@ author: Martin Dilger
   <p>What changed in EM-Studio, without the boring parts. A short note every day, a summary every Friday.</p>
 </div>
 
-<section class="features">
-  <ul class="daily-list">
-    <li><a href="{{ '/docs/blog/daily/week-2026-12-06' | relative_url }}"><strong>Week: Seeing each other, then teaching the agents</strong></a> <span>December 6, 2026</span><br>Live cursors and quizzes, splittable chapters, and agents that keep learnings.</li>
-    <li><a href="{{ '/docs/blog/daily/2026-12-06' | relative_url }}"><strong>Agents learn to take notes</strong></a> <span>December 6, 2026</span><br>Learnings between tasks, curated on the board, plus chapter descriptions that reach the agent.</li>
-    <li><a href="{{ '/docs/blog/daily/2026-12-02' | relative_url }}"><strong>Go to the cursor, split the chapter</strong></a> <span>December 2, 2026</span><br>Click an avatar to jump to their cursor; extract columns into a new chapter.</li>
-    <li><a href="{{ '/docs/blog/daily/2026-12-01' | relative_url }}"><strong>Everyone's cursor is on the board</strong></a> <span>December 1, 2026</span><br>1.4.0: live cursors and quizzes.</li>
-  </ul>
+<section class="daily-feed">
+  <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/week-2026-12-06' | relative_url }}" class="daily-card daily-card--week">
+      <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Nov 30 &ndash; Dec 6</span></div>
+      <div class="daily-card-body">
+        <h3>Seeing each other, then teaching the agents</h3>
+        <p>Live cursors and quizzes, chapters you can split, and agents that keep learnings and finally read your chapter descriptions.</p>
+        <span class="daily-card-more">Read the week &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-12-06' | relative_url }}" class="daily-card daily-card--agents">
+      <span class="daily-card-badge">Big One</span>
+      <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Dec 6</span></div>
+      <div class="daily-card-body">
+        <h3>Agents learn to take notes</h3>
+        <p>Learnings between tasks, curated on the board, plus chapter descriptions that reach the agent.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-12-02' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 2</span></div>
+      <div class="daily-card-body">
+        <h3>Go to the cursor, split the chapter</h3>
+        <p>Click an avatar to jump to their cursor. Extract columns into a new chapter.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-12-01' | relative_url }}" class="daily-card daily-card--collab">
+      <span class="daily-card-badge">Big One</span>
+      <div class="daily-card-bar"><span>Collaboration</span><span class="daily-card-date">Dec 1</span></div>
+      <div class="daily-card-body">
+        <h3>Everyone's cursor is on the board</h3>
+        <p>The 1.4.0 release note: live cursors, quizzes, display groups.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/week-2026-11-29' | relative_url }}" class="daily-card daily-card--week">
+      <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Nov 23 &ndash; 29</span></div>
+      <div class="daily-card-body">
+        <h3>From big boards to quiz night</h3>
+        <p>Lighter big boards, a contract for screens, note templates, display groups, and the weekend of quizzes and live cursors.</p>
+        <span class="daily-card-more">Read the week &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-11-28' | relative_url }}" class="daily-card daily-card--collab">
+      <div class="daily-card-bar"><span>Collaboration</span><span class="daily-card-date">Nov 28</span></div>
+      <div class="daily-card-body">
+        <h3>Quiz time, live cursors, a focus layout</h3>
+        <p>Quizzes an agent writes and the team plays on the board, cursors over a relay, one view at a time.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-11-27' | relative_url }}" class="daily-card daily-card--modeling">
+      <span class="daily-card-badge">Big One</span>
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Nov 27</span></div>
+      <div class="daily-card-body">
+        <h3>Display groups</h3>
+        <p>Chapters that belong together finally look like it: colour, name, focus, select all.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-11-26' | relative_url }}" class="daily-card daily-card--platform">
+      <div class="daily-card-bar"><span>Notes &amp; chat</span><span class="daily-card-date">Nov 26</span></div>
+      <div class="daily-card-body">
+        <h3>Templates for notes, a Compact button for chat</h3>
+        <p>Reusable note templates, chat summaries that keep the history, slice descriptions for agents.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-11-25' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Nov 25</span></div>
+      <div class="daily-card-body">
+        <h3>Screens get notes, comments and a contract</h3>
+        <p>Spec notes over screens, comments on HTML screens, and what an agent building the UI is told.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-11-24' | relative_url }}" class="daily-card daily-card--platform">
+      <div class="daily-card-bar"><span>Platform</span><span class="daily-card-date">Nov 24</span></div>
+      <div class="daily-card-body">
+        <h3>Hide an organization, watch a board load</h3>
+        <p>Hide and show organizations, a spinner that names its step, a few modeling gestures.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/2026-11-23' | relative_url }}" class="daily-card daily-card--agents">
+      <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Nov 23</span></div>
+      <div class="daily-card-body">
+        <h3>Big boards, and agents that write things down</h3>
+        <p>Lighter drawing for big boards; learnings become events instead of a file.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+  </div>
 </section>
