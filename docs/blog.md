@@ -9,6 +9,7 @@ author: Martin Dilger
 <div class="hero">
   <h1>Blog</h1>
   <p>One new article every week about Event Modeling, Event Sourcing and Vertical Sliced Architectures.</p>
+  <p>Looking for what changed in EM-Studio? See <a href="{{ '/docs/blog/daily' | relative_url }}">What's new &rarr;</a></p>
 
 </div>
 

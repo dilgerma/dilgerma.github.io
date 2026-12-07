@@ -16,6 +16,12 @@
       {% endif %}
       <ul class="header-menu">
         <li>
+          <a href="{{ '/docs/blog/daily' | relative_url }}"
+             class="{% if page.url contains '/docs/blog/daily' %}active{% endif %}">
+            What's new
+          </a>
+        </li>
+        <li>
           <a href="{{ '/agentic-engineer-course' | relative_url }}"
              class="highlight{% if page.url == '/agentic-engineer-course/' or page.url == '/agentic-engineer-course.html' %} active{% endif %}">
             Agentic Engineer
