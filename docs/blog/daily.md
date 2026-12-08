@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-08' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 8</span></div>
+      <div class="daily-card-body">
+        <h3>Jump to a chapter by name</h3>
+        <p>The jump dialog finds chapters and display groups by title.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/week-2026-12-06' | relative_url }}" class="daily-card daily-card--week">
       <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Nov 30 &ndash; Dec 6</span></div>
       <div class="daily-card-body">
