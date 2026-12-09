@@ -31,6 +31,7 @@ featured_image: /assets/images/board_history.png
     <p>Event Modeling aligns business, engineering, and AI agents on a single visual specification — from first discovery workshop to running production code.</p>
     <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
     <div class="lp-hero-ctas">
+      <a href="{{ '/docs/how-it-works' | relative_url }}" class="lp-btn-secondary">What this is about</a>
       <a href="https://app.eventmodelers.ai" class="lp-btn-primary">Start Modeling for Free</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>

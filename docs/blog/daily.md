@@ -16,8 +16,8 @@ author: Martin Dilger
     <a href="{{ '/docs/blog/daily/2026-12-08' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 8</span></div>
       <div class="daily-card-body">
-        <h3>Jump to a chapter by name</h3>
-        <p>The jump dialog finds chapters and display groups by title.</p>
+        <h3>Views, and a jump dialog that knows chapters</h3>
+        <p>Data, GDPR, security, feature and change views of the same board, plus chapter search in the jump dialog.</p>
         <span class="daily-card-more">Read &rarr;</span>
       </div>
     </a>
