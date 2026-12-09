@@ -1,5 +1,6 @@
 ---
 layout: docs
+hide_nav: true
 title: Why Event Modeling - From Requirement Gaps to a Blueprint
 description: "Why do projects miss things nobody saw coming, and what changes when everyone can see the whole picture first? A story in twenty-four pages, told from the point of view of the people who use it."
 ---
