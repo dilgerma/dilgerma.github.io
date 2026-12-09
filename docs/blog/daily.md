@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-09' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 9</span></div>
+      <div class="daily-card-body">
+        <h3>Three more views, and agents that can address each other</h3>
+        <p>Open questions, Impact and Duplicates views, and prompts that can be addressed to another agent by name.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-08' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 8</span></div>
       <div class="daily-card-body">
