@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-10' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 10</span></div>
+      <div class="daily-card-body">
+        <h3>Pin the data journey, pick your actors</h3>
+        <p>Data journeys can be pinned and regenerated, the movie strip filters by actor, learnings get cards and export/import.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-09' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 9</span></div>
       <div class="daily-card-body">
