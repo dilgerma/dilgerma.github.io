@@ -13,11 +13,11 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
-    <a href="{{ '/docs/blog/daily/2026-12-14' | relative_url }}" class="daily-card daily-card--modeling">
-      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 14</span></div>
+    <a href="{{ '/docs/blog/daily/2026-12-14' | relative_url }}" class="daily-card daily-card--agents">
+      <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Dec 14</span></div>
       <div class="daily-card-body">
-        <h3>Hover an automation, see its fields</h3>
-        <p>Automations and screens show their fields, types and mappings on hover. Archiving got fixed underneath.</p>
+        <h3>Every agent change now says why</h3>
+        <p>Agents attach a short reason to every board write, and history shows it. Automations and screens show their fields on hover.</p>
         <span class="daily-card-more">Read &rarr;</span>
       </div>
     </a>
