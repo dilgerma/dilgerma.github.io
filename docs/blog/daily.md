@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-15' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 15</span></div>
+      <div class="daily-card-body">
+        <h3>Fields get tags, and examples get manners</h3>
+        <p>Tag fields as pii or as an enumeration, and the example input matches the field's type.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-14' | relative_url }}" class="daily-card daily-card--agents">
       <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Dec 14</span></div>
       <div class="daily-card-body">
