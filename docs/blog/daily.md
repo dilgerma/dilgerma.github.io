@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-17' | relative_url }}" class="daily-card daily-card--collab">
+      <div class="daily-card-bar"><span>Collaboration</span><span class="daily-card-date">Dec 17</span></div>
+      <div class="daily-card-body">
+        <h3>Invite someone straight into their team</h3>
+        <p>Pick a team in the invite dialog and the person lands in it when they accept.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-16' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 16</span></div>
       <div class="daily-card-body">
