@@ -81,7 +81,7 @@ featured_image: /assets/images/board_history.png
     <div class="lp-showcase-list">
       <figure class="lp-showcase-item">
         <div class="lp-browser">
-          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/board</span></div>
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai</span></div>
           <img src="{{ '/assets/images/system/board-overview.png' | relative_url }}" alt="The Board: your whole system on one timeline" loading="lazy">
         </div>
         <figcaption>
@@ -91,7 +91,7 @@ featured_image: /assets/images/board_history.png
       </figure>
       <figure class="lp-showcase-item">
         <div class="lp-browser">
-          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/board/modeling</span></div>
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai</span></div>
           <img src="{{ '/assets/images/system/agent-modeling.png' | relative_url }}" alt="AI agents model right next to you" loading="lazy">
         </div>
         <figcaption>
@@ -101,7 +101,7 @@ featured_image: /assets/images/board_history.png
       </figure>
       <figure class="lp-showcase-item">
         <div class="lp-browser">
-          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/board/validation</span></div>
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai</span></div>
           <img src="{{ '/assets/images/system/model-validation.png' | relative_url }}" alt="Completeness checks catch gaps early" loading="lazy">
         </div>
         <figcaption>
@@ -111,7 +111,7 @@ featured_image: /assets/images/board_history.png
       </figure>
       <figure class="lp-showcase-item">
         <div class="lp-browser">
-          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/board/planning</span></div>
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai</span></div>
           <img src="{{ '/assets/images/system/planning-board.png' | relative_url }}" alt="Slices become a plannable backlog" loading="lazy">
         </div>
         <figcaption>
@@ -171,7 +171,7 @@ featured_image: /assets/images/board_history.png
       </figure>
       <figure class="lp-showcase-item">
         <div class="lp-browser">
-          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/board/storage</span></div>
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai</span></div>
           <img src="{{ '/assets/images/system/storage-modes.png' | relative_url }}" alt="You decide where your data lives" loading="lazy">
         </div>
         <figcaption>
@@ -181,7 +181,7 @@ featured_image: /assets/images/board_history.png
       </figure>
       <figure class="lp-showcase-item">
         <div class="lp-browser">
-          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/board/history</span></div>
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai</span></div>
           <img src="{{ '/assets/images/system/board-history.png' | relative_url }}" alt="Full board history, replay and restore" loading="lazy">
         </div>
         <figcaption>
