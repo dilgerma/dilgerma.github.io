@@ -35,7 +35,7 @@ featured_image: /assets/images/board_history.png
       <a href="https://app.eventmodelers.ai" class="lp-btn-primary">Start Modeling for Free</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
-    <p class="lp-hero-community-badge">Backed by the Event Modeling Community</p>
+    <p class="lp-hero-community-badge" title="(E)vent Modeling, (V)ertical Slices, (E)vent Sourcing">Backed by the Event Modeling Community – perfected for E.V.E</p>
   </div>
 </section>
 
