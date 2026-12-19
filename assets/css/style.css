@@ -4075,12 +4075,15 @@ img.cs-fig {
 .lp-logos-item.lp-logo-tall { height: 60px; }
 .lp-logos-item.lp-logo-tall img { height: 56px; max-width: 120px; }
 
+/* more spacing between logos so repeats of the same logo are far apart */
+.lp-logos-item { margin: 0 96px; }
+
 /* logo strip: horizontally scrollable on mobile */
 @media (max-width: 768px) {
   .lp-logos-viewport { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .lp-logos-viewport::-webkit-scrollbar { display: none; }
   .lp-logos-track { justify-content: flex-start; }
-  .lp-logos-item { margin: 0 28px; }
+  .lp-logos-item { margin: 0 44px; }
 }
 
 /* full-colour logo on a black background: keep colours, let the black blend into the dark banner */
