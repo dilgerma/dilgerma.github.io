@@ -688,7 +688,7 @@
 }
 
 /* Sovereign-AI claim below the customer logos */
-.lp-sovereign-strip { padding: 40px 24px; text-align: center; }
+.lp-sovereign-strip { padding: 28px 24px 16px; text-align: center; }
 .lp-hero-sovereign {
   display: inline-block;
   margin: 0 auto;
@@ -4040,8 +4040,8 @@ img.cs-fig {
 
 .lp-logo-square img { filter: brightness(0) invert(1); mix-blend-mode: normal; opacity: 0.75; }
 
-.lp-catalog-strip { background: #f3f1ec; padding: 28px 24px 16px; text-align: center; }
-.lp-catalog-strip .lp-hero-catalog-teaser { margin-top: 0; }
+.lp-catalog-strip { background: #f3f1ec; padding: 8px 24px 16px; text-align: center; }
+.lp-catalog-strip .lp-hero-catalog-teaser { margin-top: 0; gap: 12px; }
 .lp-catalog-strip .lp-btn-secondary {
   background: #fff;
   color: #1e2235;
