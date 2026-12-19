@@ -4191,3 +4191,27 @@ img.cs-fig {
     pointer-events: none;
 }
 .daily-card--week .daily-card-badge { top: 52px; right: 24px; background: #fff; color: var(--primary-color); }
+
+/* Homepage: hero quote and prices */
+.lp-hero-inner .lp-hero-quote { max-width: 640px; margin: 24px auto; }
+.lp-hero-quote blockquote { margin: 0; padding: 0; border: 0; background: none; font-size: 22px; line-height: 1.45; font-weight: 600; font-style: normal; color: #1e2235; }
+.lp-hero-quote figcaption { margin-top: 8px; font-size: 16px; color: #5a5d6b; }
+.lp-hero-quote a, .lp-hero-alt a, .lp-pricing-note a { color: #b8400a; text-decoration: underline; }
+.lp-hero-inner .lp-hero-alt { font-size: 16px; margin: 20px auto 28px; }
+.lp-pricing { padding: 80px 24px; background: #fff; color: #1e2235; scroll-margin-top: 100px; }
+.lp-pricing-inner { max-width: 960px; margin: 0 auto; }
+.lp-pricing h2 { font-size: 2.4rem; font-weight: 800; text-align: center; margin: 0 0 12px; color: #1e2235; }
+.lp-pricing-intro { text-align: center; font-size: 18px; color: #5a5d6b; margin: 0 0 40px; }
+.lp-pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+.lp-price-card { display: flex; flex-direction: column; padding: 32px; border: 1.5px solid #d8d6d2; border-radius: 12px; }
+.lp-price-main { border: 2px solid #ff5d17; }
+.lp-price-card h3 { font-size: 22px; font-weight: 700; margin: 0 0 8px; color: #1e2235; }
+.lp-price-card p { margin: 0 0 16px; }
+.lp-price-card .lp-price { font-size: 38px; font-weight: 800; line-height: 1.2; }
+.lp-price small { font-size: 16px; font-weight: 500; color: #5a5d6b; }
+.lp-price-card ul { margin: 0 0 28px; padding-left: 20px; }
+.lp-price-card li { margin-bottom: 8px; }
+.lp-price-card a { margin-top: auto; text-align: center; }
+.lp-price-card .lp-btn-secondary { background: #fff; color: #1e2235; border: 1.5px solid #1e2235; }
+.lp-price-card .lp-btn-secondary:hover { background: #f3f1ec; color: #1e2235; }
+.lp-pricing-note { text-align: center; margin: 28px 0 0; font-size: 16px; color: #5a5d6b; }

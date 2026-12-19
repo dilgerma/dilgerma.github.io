@@ -26,15 +26,19 @@ featured_image: /assets/images/board_history.png
     </div>
   </div>
   <div class="lp-hero-inner">
-    <span class="lp-badge">Design Awesome Software You Can Still Change in Five Years</span>
-    <h1>Your Digital Place for Business, Engineering, and AI to <span class="lp-hero-highlight">Collaborate</span></h1>
-    <p>Event Modeling aligns business, engineering, and AI agents on a single visual specification — from first discovery workshop to running production code.</p>
-    <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
+    <span class="lp-badge">Event Modeling for teams that build with AI agents</span>
+    <h1>Your team marks a slice ready. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</h1>
+    <figure class="lp-hero-quote">
+      <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
+      <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>
+    </figure>
+    <p>Business and engineering agree on one visual model. Your own AI agents build each slice from it, with tests, backend and frontend. We work alongside your team until that is routine.</p>
     <div class="lp-hero-ctas">
-      <a href="{{ '/docs/how-it-works' | relative_url }}" class="lp-btn-secondary">What this is about</a>
-      <a href="https://app.eventmodelers.ai" class="lp-btn-primary">Start Modeling for Free</a>
+      <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">Get your team there with Accelerate</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
+    <p class="lp-hero-alt"><a href="#pricing">See prices</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
+    <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
     <p class="lp-hero-community-badge">Backed by the Event Modeling Community</p>
   </div>
 </section>
@@ -594,6 +598,40 @@ featured_image: /assets/images/board_history.png
   </div>
 </section>
 
+<section class="lp-pricing" id="pricing">
+  <div class="lp-pricing-inner">
+    <h2>Prices</h2>
+    <p class="lp-pricing-intro">Bring us in to get your team working this way, or start with the tool on your own.</p>
+    <div class="lp-pricing-grid">
+      <div class="lp-price-card lp-price-main">
+        <h3>Accelerate</h3>
+        <p class="lp-price"><small>from</small> €2,500 <small>per month, per team</small></p>
+        <p>An expert in your team for 3 or 6 months, at a fixed price.</p>
+        <ul>
+          <li>Weekly 60-minute call</li>
+          <li>Unlimited model reviews and Q&amp;A</li>
+          <li>Board comments answered within 24 hours</li>
+          <li>EM-Studio licence for the whole team included</li>
+        </ul>
+        <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
+      </div>
+      <div class="lp-price-card">
+        <h3>EM-Studio Team</h3>
+        <p class="lp-price">€199 <small>per month</small></p>
+        <p>The modeling platform for your team and your own AI agents.</p>
+        <ul>
+          <li>Collaborative boards with completeness checks</li>
+          <li>Your agents work directly on the board</li>
+          <li>Open-source build kits for your stack</li>
+          <li>Export in open formats at any time</li>
+        </ul>
+        <a href="https://app.eventmodelers.ai" class="lp-btn-secondary">Start for free</a>
+      </div>
+    </div>
+    <p class="lp-pricing-note">All prices plus VAT. Enterprise or on-premises? <a href="https://tidycal.com/1gj56y6/15-minute-meeting">Let's talk</a>.</p>
+  </div>
+</section>
+
 <section class="lp-faq">
   <div class="lp-faq-inner">
     <h2>Frequently Asked Questions</h2>
@@ -635,11 +673,11 @@ featured_image: /assets/images/board_history.png
 
 <section class="lp-bottom-cta">
   <div class="lp-bottom-cta-inner">
-    <h2>Ready to align your team around a shared blueprint?</h2>
-    <p>Start modeling for free today, or join one of our hands-on workshops to get your whole team up to speed in two days.</p>
+    <h2>Ready for agents that deliver pull requests?</h2>
+    <p>With Accelerate, we work alongside your team every week until modeling a slice and handing it to agents is routine.</p>
     <div class="lp-bottom-cta-btns">
-      <a href="https://app.eventmodelers.ai" class="lp-btn-primary">Start Modeling for Free</a>
-      <a href="https://app.eventmodelers.ai/catalog" class="lp-btn-secondary">Explore Real World Event Models</a>
+      <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
+      <a href="https://app.eventmodelers.ai" class="lp-btn-secondary">Try EM-Studio for free</a>
     </div>
   </div>
 </section>
