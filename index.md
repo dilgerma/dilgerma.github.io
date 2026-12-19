@@ -38,7 +38,6 @@ featured_image: /assets/images/board_history.png
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
     <p class="lp-hero-alt"><a href="#pricing">See prices</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
-    <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
     <p class="lp-hero-community-badge">Backed by the Event Modeling Community</p>
   </div>
 </section>
@@ -70,6 +69,10 @@ featured_image: /assets/images/board_history.png
     </div>
   </div>
   <a class="lp-logos-join" href="mailto:info@nebulit.de?subject=Join%20the%20%22Companies%20doing%20awesome%20things%22%20list&body=Hi%20Martin%2C%0A%0Awe%27d%20like%20to%20join%20the%20list%20of%20companies%20doing%20awesome%20things.%0A%0ACompany%3A%20%0AWebsite%3A%20%0ALogo%20(SVG%20or%20PNG)%3A%20attached%0A%0AThanks!">Using EM-Studio and want to join this awesome list?</a>
+</section>
+
+<section class="lp-sovereign-strip">
+  <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
 </section>
 
 <section class="lp-catalog-strip">

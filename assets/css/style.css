@@ -687,10 +687,11 @@
     0 0 40px rgba(255,200,160,0.25);
 }
 
-/* Sovereign-AI claim in the hero */
-.lp-hero .lp-hero-sovereign {
+/* Sovereign-AI claim below the customer logos */
+.lp-sovereign-strip { padding: 40px 24px; text-align: center; }
+.lp-hero-sovereign {
   display: inline-block;
-  margin: 0 auto 28px;
+  margin: 0 auto;
   padding: 8px 18px;
   border-radius: 6px;
   background: linear-gradient(180deg, rgba(255, 228, 84, 0.96) 0%, rgba(255, 203, 0, 0.96) 100%);
@@ -725,13 +726,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lp-hero .lp-hero-sovereign {
+  .lp-hero-sovereign {
     animation: none;
   }
 }
 
 @media (max-width: 768px) {
-  .lp-hero .lp-hero-sovereign {
+  .lp-hero-sovereign {
     font-size: 0.92rem;
     padding: 9px 18px;
   }
@@ -4067,8 +4068,7 @@ img.cs-fig {
   .lp-hero-compact h1 { font-size: 3.25rem; margin-bottom: 22px; }
   .lp-hero-compact .lp-badge { margin-bottom: 26px; }
   .lp-hero-compact p { font-size: 1.2rem; line-height: 1.6; margin-bottom: 32px; }
-  .lp-hero-compact .lp-hero-sovereign { margin-bottom: 32px; }
-  .lp-hero-compact .lp-hero-community-badge { margin-top: 30px; }
+    .lp-hero-compact .lp-hero-community-badge { margin-top: 30px; }
 }
 
 .lp-logos-join { display: block; text-align: center; margin-top: 14px; font-size: 0.7rem; color: #8a90a6; text-decoration: none; opacity: 0.8; }
