@@ -4038,10 +4038,6 @@ img.cs-fig {
 .lp-logos-cta { color: #aab0c4; }
 .lp-logos-cta:hover { color: #fff; }
 
-/* static banner for now */
-.lp-logos-track { animation: none; width: auto; justify-content: center; }
-.lp-logos-group[aria-hidden="true"] { display: none; }
-.lp-logos-viewport { -webkit-mask-image: none; mask-image: none; }
 .lp-logo-square img { filter: brightness(0) invert(1); mix-blend-mode: normal; opacity: 0.75; }
 
 .lp-catalog-strip { background: #f3f1ec; padding: 32px 24px; text-align: center; }

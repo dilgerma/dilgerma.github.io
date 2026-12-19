@@ -55,6 +55,7 @@ featured_image: /assets/images/board_history.png
       <div class="lp-logos-item lp-logo-tall lp-logo-color"><a href="https://showandtally.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/showandtally.webp' | relative_url }}" alt="Show and Tally" loading="lazy"></a></div>
       <div class="lp-logos-item"><a href="https://www.evntd.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/evntd.webp' | relative_url }}" alt="Evntd" loading="lazy"></a></div>
       <div class="lp-logos-item"><a href="https://customers.ai/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/customers-ai.svg' | relative_url }}" alt="Customers.ai" loading="lazy"></a></div>
+      <div class="lp-logos-item lp-logo-light"><a href="https://copingcard.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/copingcard.svg' | relative_url }}" alt="CopingCard" loading="lazy"></a></div>
     </div>
     <div class="lp-logos-group" aria-hidden="true">
       <div class="lp-logos-item"><img src="{{ '/assets/images/customers/dccs.svg' | relative_url }}" alt="DCCS" loading="lazy"></div>
@@ -65,6 +66,7 @@ featured_image: /assets/images/board_history.png
       <div class="lp-logos-item lp-logo-tall lp-logo-color"><a href="https://showandtally.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/showandtally.webp' | relative_url }}" alt="Show and Tally" loading="lazy"></a></div>
       <div class="lp-logos-item"><a href="https://www.evntd.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/evntd.webp' | relative_url }}" alt="Evntd" loading="lazy"></a></div>
       <div class="lp-logos-item"><a href="https://customers.ai/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/customers-ai.svg' | relative_url }}" alt="Customers.ai" loading="lazy"></a></div>
+      <div class="lp-logos-item lp-logo-light"><a href="https://copingcard.com/" target="_blank" rel="noopener"><img src="{{ '/assets/images/customers/copingcard.svg' | relative_url }}" alt="CopingCard" loading="lazy"></a></div>
     </div>
     </div>
   </div>
