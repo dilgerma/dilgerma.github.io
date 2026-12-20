@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-20' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 20</span></div>
+      <div class="daily-card-body">
+        <h3>Business rules get a line of their own</h3>
+        <p>A spec lane takes general rules as markdown. Build agents read them first; scenarios still win.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-19' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 19</span></div>
       <div class="daily-card-body">
