@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/week-2026-12-20' | relative_url }}" class="daily-card daily-card--week">
+      <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Dec 14 &ndash; 20</span></div>
+      <div class="daily-card-body">
+        <h3>Reasons, tags and a tutorial that runs on your board</h3>
+        <p>Agents say why, fields get tags, rules get a lane, and a tutorial builds a coffee shop on your own board.</p>
+        <span class="daily-card-more">Read the week &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-20' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 20</span></div>
       <div class="daily-card-body">
@@ -59,6 +67,14 @@ author: Martin Dilger
         <h3>Every agent change now says why</h3>
         <p>Agents attach a short reason to every board write, and history shows it. Automations and screens show their fields on hover.</p>
         <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
+    <a href="{{ '/docs/blog/daily/week-2026-12-13' | relative_url }}" class="daily-card daily-card--week">
+      <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Dec 7 &ndash; 13</span></div>
+      <div class="daily-card-body">
+        <h3>Eight ways to look at a board</h3>
+        <p>Read-only views that answer one question each, pinned data journeys, agents addressing agents and a second UmaDB kit.</p>
+        <span class="daily-card-more">Read the week &rarr;</span>
       </div>
     </a>
     <a href="{{ '/docs/blog/daily/2026-12-12' | relative_url }}" class="daily-card daily-card--agents">
