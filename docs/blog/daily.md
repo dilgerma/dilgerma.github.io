@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-21' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 21</span></div>
+      <div class="daily-card-body">
+        <h3>Specifications that check themselves</h3>
+        <p>Scenarios run as tests, business rules as invariants. Quint runs in the browser.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/week-2026-12-20' | relative_url }}" class="daily-card daily-card--week">
       <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Dec 14 &ndash; 20</span></div>
       <div class="daily-card-body">
