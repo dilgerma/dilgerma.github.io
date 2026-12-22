@@ -32,7 +32,7 @@ featured_image: /assets/images/board_history.png
       <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
       <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>
     </figure>
-    <p>Business and engineering agree on one visual model. Your own AI agents build each slice from it, with tests, backend and frontend. We work alongside your team until that is routine.</p>
+    <p>Business and engineering agree on one visual model. Your own AI agents build each slice from it, with tests, backend and frontend. With Accelerate, your team gets there in less than a month.</p>
     <div class="lp-hero-ctas">
       <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">Get your team there with Accelerate</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
@@ -614,13 +614,15 @@ featured_image: /assets/images/board_history.png
     <div class="lp-pricing-grid">
       <div class="lp-price-card lp-price-main">
         <h3>Accelerate</h3>
-        <p class="lp-price"><small>from</small> €2,500 <small>per month, per team</small></p>
-        <p>An expert in your team for 3 or 6 months, at a fixed price.</p>
+        <p class="lp-price">€12,500 <small>for 3 months, per team</small></p>
+        <p>Your team ships with AI agents in less than a month. Then we stay two more months to make sure it lasts.</p>
         <ul>
+          <li>2-day workshop on your own project</li>
           <li>Weekly 60-minute call</li>
           <li>Unlimited model reviews and Q&amp;A</li>
           <li>Board comments answered within 24 hours</li>
           <li>EM-Studio licence for the whole team included</li>
+          <li>Extend for €2,500 a month, cancel monthly</li>
         </ul>
         <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
       </div>
@@ -683,7 +685,7 @@ featured_image: /assets/images/board_history.png
 <section class="lp-bottom-cta">
   <div class="lp-bottom-cta-inner">
     <h2>Ready for agents that deliver pull requests?</h2>
-    <p>With Accelerate, we work alongside your team every week until modeling a slice and handing it to agents is routine.</p>
+    <p>With Accelerate, your team ships with AI agents in less than a month. Then we stay two more months to make sure it lasts.</p>
     <div class="lp-bottom-cta-btns">
       <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
       <a href="https://app.eventmodelers.ai" class="lp-btn-secondary">Try EM-Studio for free</a>
