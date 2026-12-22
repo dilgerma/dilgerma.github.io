@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-22' | relative_url }}" class="daily-card daily-card--agents">
+      <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Dec 22</span></div>
+      <div class="daily-card-body">
+        <h3>The agent checks your rules</h3>
+        <p>Uncovered rules and odd scenarios, listed on the lane. Quint steps aside.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-21' | relative_url }}" class="daily-card daily-card--modeling">
       <div class="daily-card-bar"><span>Modeling</span><span class="daily-card-date">Dec 21</span></div>
       <div class="daily-card-body">
