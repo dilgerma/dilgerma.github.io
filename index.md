@@ -37,7 +37,7 @@ featured_image: /assets/images/board_history.png
       <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">Get your team there with Accelerate</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
-    <p class="lp-hero-alt"><a href="#pricing">See prices</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
+    <p class="lp-hero-alt"><a href="#pricing">See plans</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
     <p class="lp-hero-community-badge">Backed by the Event Modeling Community</p>
   </div>
 </section>
@@ -636,12 +636,11 @@ featured_image: /assets/images/board_history.png
 
 <section class="lp-pricing" id="pricing">
   <div class="lp-pricing-inner">
-    <h2>Prices</h2>
+    <h2>Plans</h2>
     <p class="lp-pricing-intro">Bring us in to get your team working this way, or start with the tool on your own.</p>
     <div class="lp-pricing-grid">
       <div class="lp-price-card lp-price-main">
         <h3>Accelerate</h3>
-        <p class="lp-price">€12,500 <small>for 3 months, per team</small></p>
         <p>Your team ships with AI agents in less than a month. Then we stay two more months to make sure it lasts.</p>
         <ul>
           <li>2-day workshop on your own project</li>
@@ -649,13 +648,11 @@ featured_image: /assets/images/board_history.png
           <li>Unlimited model reviews and Q&amp;A</li>
           <li>Board comments answered within 24 hours</li>
           <li>EM-Studio licence for the whole team included</li>
-          <li>Extend for €2,500 a month, cancel monthly</li>
         </ul>
         <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
       </div>
       <div class="lp-price-card">
         <h3>EM-Studio Team</h3>
-        <p class="lp-price">€199 <small>per month</small></p>
         <p>The modeling platform for your team and your own AI agents.</p>
         <ul>
           <li>Collaborative boards with completeness checks</li>
@@ -666,7 +663,7 @@ featured_image: /assets/images/board_history.png
         <a href="https://app.eventmodelers.ai" class="lp-btn-secondary">Start for free</a>
       </div>
     </div>
-    <p class="lp-pricing-note">All prices plus VAT. Enterprise or on-premises? <a href="https://tidycal.com/1gj56y6/15-minute-meeting">Let's talk</a>.</p>
+    <p class="lp-pricing-note">Enterprise or on-premises? <a href="https://tidycal.com/1gj56y6/15-minute-meeting">Let's talk</a>.</p>
   </div>
 </section>
 
