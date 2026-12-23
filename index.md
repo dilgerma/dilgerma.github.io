@@ -643,6 +643,7 @@ featured_image: /assets/images/board_history.png
     <div class="lp-price-card lp-price-main">
       <h3>What's included</h3>
       <ul>
+        <li>An experienced expert on your team</li>
         <li>2-day workshop on your own project</li>
         <li>Weekly 60-minute call</li>
         <li>Unlimited model reviews and Q&amp;A</li>
@@ -663,6 +664,7 @@ featured_image: /assets/images/board_history.png
         <h3>Accelerate</h3>
         <p>Your team ships with AI agents in less than a month. Then we stay two more months to make sure it lasts.</p>
         <ul>
+          <li>An experienced expert on your team</li>
           <li>2-day workshop on your own project</li>
           <li>Weekly 60-minute call</li>
           <li>Unlimited model reviews and Q&amp;A</li>
