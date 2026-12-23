@@ -32,13 +32,13 @@ featured_image: /assets/images/board_history.png
       <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
       <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>
     </figure>
-    <p>Business and engineering agree on one visual model. Your own AI agents build each slice from it, with tests, backend and frontend. With Accelerate, your team gets there in less than a month.</p>
+    <p>One visual model for business and engineering. Your AI agents build it slice by slice, tests included. With Accelerate, you’re there in under a month.</p>
     <div class="lp-hero-ctas">
       <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">Get your team there with Accelerate</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
     <p class="lp-hero-alt"><a href="#pricing">See plans</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
-    <p class="lp-hero-community-badge">Backed by the Event Modeling Community. Event Modeling - nothing else.</p>
+    <p class="lp-hero-community-badge">Backed by the Event Modeling Community.<br>100% Event Modeling.</p>
   </div>
 </section>
 
