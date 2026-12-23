@@ -229,8 +229,7 @@ featured_image: /assets/images/board_history.png
 </section>
 
 <section class="lp-ready">
-  <div class="lp-ready-tiles" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <h2>Ready to model your next system together?</h2>
+  <h2>Ready to collaborate?</h2>
   <a href="https://app.eventmodelers.ai" class="lp-ready-btn">Get started</a>
 </section>
 

@@ -3998,11 +3998,6 @@ img.cs-fig {
 
 /* Dark "ready to model" banner */
 .lp-ready { background: #131826; text-align: center; padding: 96px 24px; }
-.lp-ready-tiles { display: flex; justify-content: center; gap: 10px; margin-bottom: 32px; }
-.lp-ready-tiles i { width: 24px; height: 24px; border-radius: 7px; background: #1fbce5; }
-.lp-ready-tiles i:nth-child(2) { background: #fedd15; }
-.lp-ready-tiles i:nth-child(3) { background: #f9a23a; }
-.lp-ready-tiles i:nth-child(4) { background: #b388bd; }
 .lp-ready h2 { color: #fff; font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; letter-spacing: -0.035em; font-weight: 800; margin: 0 auto 40px; max-width: 1000px; text-wrap: balance; }
 .lp-ready-btn { display: inline-block; background: #56b9d1; color: #fff; font-weight: 700; font-size: 1.125rem; padding: 18px 40px; border-radius: 999px; text-decoration: none; }
 .lp-ready-btn:hover { background: #3fa9c3; color: #fff; }
