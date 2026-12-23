@@ -518,8 +518,8 @@ permalink: /cheatsheet/
         <h3>Modeling with AI</h3>
         <p style="margin-bottom:16px;">Installs the agent skills and board connection needed to run Event Modeling conversationally - brainstorm events, sequence them, sketch storyboards, and write Given-When-Then scenarios straight onto the board from a chat with Claude Code.</p>
         <div class="cs-code-block">
-          <code>npx @eventmodelers/agent-modeling-kit@latest install</code>
-          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/agent-modeling-kit@latest install">Copy</button>
+          <code>npx @eventmodelers/cli@latest init --modeling</code>
+          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/cli@latest init --modeling">Copy</button>
         </div>
       </div>
       <div class="lp-benefit-card">
@@ -527,16 +527,16 @@ permalink: /cheatsheet/
         <h3>Building from an Event Model</h3>
         <p style="margin-bottom:16px;">Mark a slice <em>Planned</em> on the board and a build kit picks it up: it reads the slice definition, implements it, runs the tests, commits, and flips the status to <em>Done</em> - automatically. Pick the kit that matches your stack.</p>
         <div class="cs-code-block">
-          <code>npx @eventmodelers/build-kit-supabase@latest install</code>
-          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/build-kit-supabase@latest install">Copy</button>
+          <code>npx @eventmodelers/cli@latest init --stack supabase</code>
+          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/cli@latest init --stack supabase">Copy</button>
         </div>
         <div class="cs-code-block">
-          <code>npx @eventmodelers/build-kit-node@latest install</code>
-          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/build-kit-node@latest install">Copy</button>
+          <code>npx @eventmodelers/cli@latest init --stack node</code>
+          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/cli@latest init --stack node">Copy</button>
         </div>
         <div class="cs-code-block">
-          <code>npx @eventmodelers/build-kit-axon@latest install</code>
-          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/build-kit-axon@latest install">Copy</button>
+          <code>npx @eventmodelers/cli@latest init --stack axon</code>
+          <button type="button" class="cs-copy-btn" data-copy="npx @eventmodelers/cli@latest init --stack axon">Copy</button>
         </div>
       </div>
     </div>

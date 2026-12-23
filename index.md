@@ -32,9 +32,9 @@ featured_image: /assets/images/board_history.png
       <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
       <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>
     </figure>
-    <p>One visual model for business and engineering. Your AI agents build it slice by slice, tests included. With Accelerate, you’re there in under a month.</p>
+    <p>One visual model for business and engineering. Your AI agents build it slice by slice, tests included. With <a href="#accelerate">Accelerate</a>, you’re there in under a month.</p>
     <div class="lp-hero-ctas">
-      <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">Get your team there with Accelerate</a>
+      <a href="#accelerate" class="lp-btn-primary">Get your team there with Accelerate</a>
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
     <p class="lp-hero-alt"><a href="#pricing">See plans</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
@@ -77,13 +77,6 @@ featured_image: /assets/images/board_history.png
 
 <section class="lp-sovereign-strip">
   <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
-</section>
-
-<section class="lp-catalog-strip">
-  <div class="lp-hero-catalog-teaser">
-    <p class="lp-hero-catalog-text">Curious? Here you can see some real world examples</p>
-    <a href="https://app.eventmodelers.ai/catalog" class="lp-btn-secondary">Explore Real World Event Models</a>
-  </div>
 </section>
 
 <section class="lp-showcase">
@@ -424,6 +417,15 @@ featured_image: /assets/images/board_history.png
   </div>
 </section>
 
+<section class="lp-pricing" id="agents">
+  <div class="lp-pricing-inner">
+    <h2>Get your agent started</h2>
+    <p class="lp-pricing-intro">Paste this into your AI agent:</p>
+    <p class="lp-agent-prompt"><code>Read https://eventmodelers.ai/llms.txt and help me get started.</code></p>
+    <p class="lp-pricing-note"><a href="{{ '/llms.txt' | relative_url }}">Agent instructions</a> · <a href="https://github.com/Nebulit-GmbH/Eventmodelers-Build-Kits/tree/main/eventmodelers-cli" target="_blank" rel="noopener noreferrer">Skills and build kits</a></p>
+  </div>
+</section>
+
 <section class="lp-stories">
   <div class="lp-stories-inner">
     <span class="lp-badge" style="background:rgba(99,102,241,0.12);color:#6366f1;border-color:rgba(99,102,241,0.3);">Real Use Cases</span>
@@ -634,6 +636,24 @@ featured_image: /assets/images/board_history.png
   </div>
 </section>
 
+<section class="lp-pricing lp-accelerate" id="accelerate">
+  <div class="lp-pricing-inner">
+    <h2>Accelerate</h2>
+    <p class="lp-pricing-intro">Your team ships with AI agents in less than a month. Then we stay two more months to make sure it lasts.</p>
+    <div class="lp-price-card lp-price-main">
+      <h3>What's included</h3>
+      <ul>
+        <li>2-day workshop on your own project</li>
+        <li>Weekly 60-minute call</li>
+        <li>Unlimited model reviews and Q&amp;A</li>
+        <li>Board comments answered within 24 hours</li>
+        <li>EM-Studio licence for the whole team included</li>
+      </ul>
+      <a href="https://tidycal.com/1gj56y6/15-minute-meeting" class="lp-btn-primary" target="_blank" rel="noopener noreferrer">Book a 15-minute call</a>
+    </div>
+  </div>
+</section>
+
 <section class="lp-pricing" id="pricing">
   <div class="lp-pricing-inner">
     <h2>Plans</h2>
@@ -649,7 +669,7 @@ featured_image: /assets/images/board_history.png
           <li>Board comments answered within 24 hours</li>
           <li>EM-Studio licence for the whole team included</li>
         </ul>
-        <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
+        <a href="#accelerate" class="lp-btn-primary">See Accelerate</a>
       </div>
       <div class="lp-price-card">
         <h3>EM-Studio Team</h3>
@@ -711,7 +731,7 @@ featured_image: /assets/images/board_history.png
     <h2>Ready for agents that deliver pull requests?</h2>
     <p>With Accelerate, your team ships with AI agents in less than a month. Then we stay two more months to make sure it lasts.</p>
     <div class="lp-bottom-cta-btns">
-      <a href="https://nebulit.de/en/agentic-accelerate.html" class="lp-btn-primary">See Accelerate</a>
+      <a href="#accelerate" class="lp-btn-primary">See Accelerate</a>
       <a href="https://app.eventmodelers.ai" class="lp-btn-secondary">Try EM-Studio for free</a>
     </div>
   </div>

@@ -749,21 +749,6 @@
   color: #c94500;
 }
 
-.lp-hero-catalog-teaser {
-  margin-top: 24px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-}
-
-.lp-hero-catalog-text {
-  margin: 0;
-  font-size: 0.95rem;
-  color: rgba(30,34,53,0.6);
-  text-align: center;
-}
-
 /* Problem statement section */
 .lp-problems {
   background: #fff;
@@ -4053,18 +4038,6 @@ img.cs-fig {
 
 .lp-logo-square img { filter: brightness(0) invert(1); mix-blend-mode: normal; opacity: 0.75; }
 
-.lp-catalog-strip { background: #f3f1ec; padding: 8px 24px 16px; text-align: center; }
-.lp-catalog-strip .lp-hero-catalog-teaser { margin-top: 0; gap: 12px; }
-.lp-catalog-strip .lp-btn-secondary {
-  background: #fff;
-  color: #1e2235;
-  border: 1.5px solid #d8d6d2;
-}
-.lp-catalog-strip .lp-btn-secondary:hover {
-  background: #fff;
-  border-color: #ff5d17;
-  color: #ff5d17;
-}
 .lp-logos-title { font-size: 0.65rem; letter-spacing: 0.06em; margin-bottom: 10px; }
 /* logos 25% smaller */
 .lp-logos-item { height: 36px; }
@@ -4208,10 +4181,13 @@ img.cs-fig {
 .lp-hero-inner .lp-hero-quote { max-width: 640px; margin: 24px auto; }
 .lp-hero-quote blockquote { margin: 0; padding: 0; border: 0; background: none; font-size: 22px; line-height: 1.45; font-weight: 600; font-style: normal; color: #1e2235; }
 .lp-hero-quote figcaption { margin-top: 8px; font-size: 16px; color: #5a5d6b; }
-.lp-hero-quote a, .lp-hero-alt a, .lp-pricing-note a { color: #b8400a; text-decoration: underline; }
+.lp-hero p a, .lp-hero-quote a, .lp-pricing-note a { color: #b8400a; text-decoration: underline; }
 .lp-hero-inner .lp-hero-alt { font-size: 16px; margin: 20px auto 28px; }
 .lp-pricing { padding: 80px 24px; background: #fff; color: #1e2235; scroll-margin-top: 100px; }
 .lp-pricing-inner { max-width: 960px; margin: 0 auto; }
+.lp-agent-prompt { text-align: center; font-size: 18px; margin: 0; overflow-wrap: anywhere; }
+.lp-accelerate { background: #f7f7f9; }
+.lp-accelerate .lp-price-card { max-width: 560px; margin: 0 auto; }
 .lp-pricing h2 { font-size: 2.4rem; font-weight: 800; text-align: center; margin: 0 0 12px; color: #1e2235; }
 .lp-pricing-intro { text-align: center; font-size: 18px; color: #5a5d6b; margin: 0 0 40px; }
 .lp-pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }

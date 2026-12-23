@@ -114,7 +114,7 @@ featured_image: /assets/images/sketch-screens.png
             <div class="lp-story-step-num">1</div>
             <div>
               <div class="lp-story-step-title">Install the agent kit</div>
-              <div class="lp-story-step-body">One command sets up everything — agent loop, board connection, skills installed in Claude Code: <code>npx @eventmodelers/agent-modeling-kit@latest install</code></div>
+              <div class="lp-story-step-body">One command sets up everything — agent loop, board connection, skills installed in Claude Code: <code>npx @eventmodelers/cli@latest init --modeling</code></div>
             </div>
           </div>
           <div class="lp-story-step">
@@ -272,7 +272,7 @@ featured_image: /assets/images/sketch-screens.png
             <div class="lp-story-step-num">1</div>
             <div>
               <div class="lp-story-step-title">Install the agent kit</div>
-              <div class="lp-story-step-body">One command sets up everything — skills installed in Claude Code, board connection configured: <code>npx @eventmodelers/agent-modeling-kit@latest install</code></div>
+              <div class="lp-story-step-body">One command sets up everything — skills installed in Claude Code, board connection configured: <code>npx @eventmodelers/cli@latest init --modeling</code></div>
             </div>
           </div>
           <div class="lp-story-step">
@@ -525,14 +525,14 @@ featured_image: /assets/images/sketch-screens.png
             <div class="lp-story-step-num">1</div>
             <div>
               <div class="lp-story-step-title">Install the build kit for your stack</div>
-              <div class="lp-story-step-body">One command installs the agent loop, skills, and board connection inside your project. Choose the kit that matches your backend: <code>npx @eventmodelers/build-kit-node install</code> for Node.js, <code>npx @eventmodelers/build-kit-axon install</code> for Axon/Java, or <code>npx @eventmodelers/build-kit-supabase install</code> for Supabase. The installer asks for your API token and Organization ID — everything else is automatic.</div>
+              <div class="lp-story-step-body">One command installs the agent loop, skills, and board connection inside your project. Choose the kit that matches your backend: <code>npx @eventmodelers/cli init --stack node</code> for Node.js, <code>npx @eventmodelers/cli init --stack axon</code> for Axon/Java, or <code>npx @eventmodelers/cli init --stack supabase</code> for Supabase. The installer asks for your API token, Organization ID and Board ID — everything else is automatic.</div>
             </div>
           </div>
           <div class="lp-story-step">
             <div class="lp-story-step-num">2</div>
             <div>
               <div class="lp-story-step-title">Start the agent loop</div>
-              <div class="lp-story-step-body">Open a terminal and start the ralph loop: <code>cd .build-kit-node && ./ralph.sh</code>. The loop polls for work every few seconds. Optionally start the realtime agent in a second terminal — it subscribes to board events over Supabase Realtime so the loop reacts instantly the moment a slice status changes, without any polling delay.</div>
+              <div class="lp-story-step-body">Open a terminal in your project and run <code>npx @eventmodelers/cli run</code>. It starts the realtime agent and the task loop together, so the build reacts as soon as a slice status changes.</div>
             </div>
           </div>
           <div class="lp-story-step">

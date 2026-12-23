@@ -1,0 +1,47 @@
+# Eventmodelers
+
+> Eventmodelers (EM-Studio) is a platform for Event Modeling. A team models its system on a board, and AI agents read that model and build it slice by slice, tests included. This file tells an agent how to get started.
+
+## Getting started
+
+Requirements: Node.js 20.18 or later, and an account at https://app.eventmodelers.ai.
+
+1. Ask the user which stack they use, and whether they want to build code or only model.
+2. The installer asks for an API token, Organization ID and Board ID, found at https://app.eventmodelers.ai/account. Ask the user to run the command in their own terminal and enter these there. Do not ask them to paste the token into the chat, and never commit `.eventmodelers/config.json`.
+3. Install in the project folder:
+
+        npx @eventmodelers/cli init                    # pick a stack from a menu
+        npx @eventmodelers/cli init --stack node       # Node.js / TypeScript
+        npx @eventmodelers/cli init --stack supabase   # Supabase
+        npx @eventmodelers/cli init --stack axon       # Axon Framework (Java/Kotlin)
+        npx @eventmodelers/cli init --stack classic    # existing codebase, any language
+        npx @eventmodelers/cli init --modeling         # modeling only, no backend scaffold
+
+4. Check the installation with `npx @eventmodelers/cli status`.
+5. Start the agent loop:
+
+        npx @eventmodelers/cli run               # build the slices marked Planned on the board
+        npx @eventmodelers/cli run --modeling    # answer modeling prompts sent from the board
+
+To try a build stack with a ready-made sample model, add `--demo` to `init --stack <name>`.
+
+## Where to find the skills
+
+After installation the skills are in `.claude/skills/` in the project. Which skills you get depends on the stack. In Claude Code, call a skill with `/skill-name`, for example `/connect` to set up the board connection.
+
+The source of all skills is public:
+
+- [Shared skills](https://github.com/Nebulit-GmbH/Eventmodelers-Build-Kits/tree/main/eventmodelers-cli/shared/skills): connect, API reference, slice status, feedback
+- [Modeling skills](https://github.com/Nebulit-GmbH/Eventmodelers-Build-Kits/tree/main/eventmodelers-cli/stacks/modeling-kit/templates/.claude/skills): timeline, storyboard, place-element, Event Modeling method
+- [Build skills per stack](https://github.com/Nebulit-GmbH/Eventmodelers-Build-Kits/tree/main/eventmodelers-cli/stacks): each stack has its own in `templates/.claude/skills`
+
+## How slices are built
+
+A slice with status `Planned` is ready to be built. The build agent implements it, runs the tests, commits and sets the status to `Done`. If a slice is ambiguous, comment on it and set it to `Blocked` instead of guessing.
+
+## More
+
+- [CLI documentation](https://github.com/Nebulit-GmbH/Eventmodelers-Build-Kits/tree/main/eventmodelers-cli): all stacks and options
+- [Platform documentation](https://app.eventmodelers.ai/documentation)
+- [Event Modeling cheatsheet](https://eventmodelers.ai/cheatsheet)
+- Contact: info@nebulit.de
