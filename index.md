@@ -38,7 +38,7 @@ featured_image: /assets/images/board_history.png
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
     <p class="lp-hero-alt"><a href="#pricing">See plans</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
-    <p class="lp-hero-community-badge">Backed by the Event Modeling Community</p>
+    <p class="lp-hero-community-badge">Backed by the Event Modeling Community. Event Modeling - nothing else.</p>
   </div>
 </section>
 
