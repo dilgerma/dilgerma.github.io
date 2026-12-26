@@ -28,17 +28,15 @@ featured_image: /assets/images/board_history.png
   <div class="lp-hero-inner">
     <span class="lp-badge">Built with the Event Modeling Community</span>
     <h1>EM-Studio, the Event Modeling tool where Teams &amp; Agents collaborate</h1>
-    <p class="lp-hero-slogan">Your team marks a slice <span class="lp-hero-highlight lp-hero-highlight-ready">ready</span>. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</p>
+    <p class="lp-hero-slogan">The team models the <span class="lp-hero-highlight lp-hero-highlight-ready">slices</span>. Agents deliver the <span class="lp-hero-highlight">pull requests</span>.</p>
     <figure class="lp-hero-quote">
       <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
       <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>
     </figure>
     <p>One visual model for business and engineering. Your AI agents build it slice by slice, tests included. With <a href="#accelerate">Accelerate</a>, you’re there in under a month.</p>
     <div class="lp-hero-ctas">
-      <a href="#accelerate" class="lp-btn-primary">Get your team there with Accelerate</a>
-      <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
+      <a href="https://tidycal.com/1gj56y6/15-minute-meeting-3l2yeyn" class="lp-btn-primary" target="_blank" rel="noopener noreferrer">Book a free Discovery Call</a>
     </div>
-    <p class="lp-hero-alt"><a href="#pricing">See plans</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
   </div>
 </section>
 
