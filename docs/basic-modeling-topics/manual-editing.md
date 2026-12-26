@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Manual Editing - Event Modeling Toolkit for Miro
 description: "ATTENTION: Manuel Editing requires Opt-In. You need to activate it per configuration."
 ---
 

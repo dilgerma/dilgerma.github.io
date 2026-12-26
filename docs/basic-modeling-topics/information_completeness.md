@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Information Completeness - Event Modeling Toolkit for Miro
 description: "The color of the arrows show, how information is flowing in the system."
 ---
 

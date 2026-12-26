@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Data View
+title: Data View - Event Modeling Toolkit for Miro
 description: "This View allows you to adjust the schema for each element."
 ---
 

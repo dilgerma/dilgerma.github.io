@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Jira Integration - Event Modeling Toolkit for Miro
 description: "Slices can be connected to Jira Tickets."
 ---
 

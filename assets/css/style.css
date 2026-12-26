@@ -126,6 +126,15 @@
   margin-bottom: 24px;
 }
 
+.lp-hero .lp-hero-slogan {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #1e2235;
+  max-width: none; /* one line on desktop */
+  margin-bottom: 32px;
+}
+
 .lp-hero-highlight {
   position: relative;
   display: inline-block;
@@ -871,6 +880,9 @@
   }
   .lp-hero p {
     font-size: 1.05rem;
+  }
+  .lp-hero .lp-hero-slogan {
+    font-size: 1.25rem;
   }
   .lp-benefits-inner h2,
   .lp-usecases-inner h2,

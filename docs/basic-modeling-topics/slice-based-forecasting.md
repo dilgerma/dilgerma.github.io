@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Slice-based Forecasting - Event Modeling Toolkit for Miro
 description: "Based on the existing Event Model, we can start to make some forecasts about the current Progress."
 ---
 

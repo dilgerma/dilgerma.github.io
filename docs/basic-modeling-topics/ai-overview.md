@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: AI Configuration
+title: AI Configuration - Event Modeling Toolkit for Miro
 description: "Configure your AI Model, Tokens and LLM settings to enable AI-powered features in the Event Modeling Toolkit."
 ---
 

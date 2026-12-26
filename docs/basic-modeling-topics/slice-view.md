@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Slice View - Event Modeling Toolkit for Miro
 description: "This View only shows something if you select a slice."
 ---
 

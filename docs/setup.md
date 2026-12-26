@@ -1,69 +1,59 @@
 ---
 layout: docs
-title: Event Modeling Setup - Install the EM-Studio
-description: "Welcome to the EM-Studio setup guide. This page will walk you through the installation and initial configuration process."
+title: EM-Studio Setup - Get Started with Event Modeling and AI Agents
+description: "Set up EM-Studio, the Event Modeling web app: create an account, open a board and connect your AI coding agent with the CLI or the MCP server."
 ---
 
-# Setting up the EM-Studio
+# Set up EM-Studio
 
-Welcome to the EM-Studio setup guide. This page will walk you through the installation and initial configuration process.
+EM-Studio is a web app for Event Modeling. You model on a board in the browser, and your own AI agents read that model and build it slice by slice. There is nothing to install for modeling, and you do not need Miro.
 
-<div class="privacy" markdown="1">
-
-## 🔒 Privacy First - Your Data Stays Yours
-
-**The EM-Studio is built with Privacy First principles:**
-
-- ✅ **No data is ever sent to any external system**
-- ✅ **We will never use your Intellectual Property (because we never see it)**
-- ✅ **No data ever leaves your Miro Board without you knowing ( for example by manually using our local running codegen container )**
-- ✅ **No AI is used without you actively enabling it**
-- ✅ **Only members on your Miro Team can access the data**
-
+<div class="info-box">
+  Looking for the older Miro plugin? See <a href="/docs/miro-toolkit-setup/">Event Modeling Toolkit for Miro (Legacy)</a>.
 </div>
 
-Your event models, business processes, and all board content remain completely private and secure within Miro.
+## 1. Open EM-Studio
 
----
+Go to [app.eventmodelers.ai](https://app.eventmodelers.ai), and create a board. The local version is free, runs entirely in your browser and needs no account. To work with your team or with AI agents, sign in and use a cloud board. You can [try that free for 7 days](/docs/how_to_get_a_license/). The [step-by-step tutorials](https://app.eventmodelers.ai/step-by-step) show how to add a chapter, slices and elements.
 
-<div class="video-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/1Ntnye1Lo7k" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+## 2. Connect your AI agent
 
-## Prerequisites
+Agents need a cloud board, so sign in first. There are two ways to connect them, and you can use both.
 
-Before you begin, ensure you have the following:
+### With the MCP server
 
-- A Miro account (free or paid)
-- Access to the Miro board where you want to install the toolkit
-- Administrator or edit permissions on the board
+Best if you want to work on a board from Claude Code or Claude Desktop. In Claude Code:
 
-## Installation
+```bash
+claude mcp add eventmodelers --transport http https://api.eventmodelers.ai/mcp
+```
 
-### Step 1: Install from Miro Marketplace
+Then run `/mcp` in Claude Code and sign in in the browser. The [MCP server guide](/docs/mcp-server/) covers Claude Desktop and API tokens too.
 
-1. Open your Miro board
-2. Click on the **Apps** icon in the left sidebar
-3. Search for "Eventmodeling"
-4. Click **Install** to add the app to your board
+### With the CLI
 
-[You can also directly install it from here](https://miro.com/marketplace/eventmodeling/)
+Best if an agent should build finished slices in your project. You need Node.js 22 or later. Run this in your project folder:
 
-### Step 2: Authorize the App
+```bash
+npx @eventmodelers/cli init              # pick a stack from a menu
+npx @eventmodelers/cli init --modeling   # modeling only, no backend scaffold
+npx @eventmodelers/cli status            # check the installation
+```
 
-After installation, you'll need to authorize the app:
+The installer asks for an API token, an Organization ID and a Board ID. You find them on your [account page](https://app.eventmodelers.ai/account). Never commit `.eventmodelers/config.json`, it contains your token.
 
-1. Click **Allow** when prompted to grant permissions
-2. The app needs access to:
-   - Read and write board content
-   - Create and modify shapes
-   - Access user information
+## 3. Let the agent work
 
-   
-       
+```bash
+npx @eventmodelers/cli run               # build the slices marked Planned
+npx @eventmodelers/cli run --modeling    # answer modeling prompts from the board
+```
 
-## Next Steps
+A build agent picks up a slice with the status `Planned`, implements it, runs the tests, commits and sets the slice to `Done`.
 
-Now that you've completed the setup, proceed to:
+## Next steps
 
-- [Tooling](../basic-modeling) - Learn the fundamentals of event modeling toolkit
+- [EM-Studio documentation](https://app.eventmodelers.ai/documentation)
+- [MCP server for Event Modeling](/docs/mcp-server/)
+- [Event Modeling tutorial](/docs/event-modeling-tutorial/)
+- [Event Modeling cheatsheet](/cheatsheet/)

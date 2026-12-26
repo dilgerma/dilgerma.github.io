@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Overview Tab
+title: Overview Tab - Event Modeling Toolkit for Miro
 description: "The Overview tab is typically your starting point if you want to navigate the model quickly, access additional information like the data trail analysis or"
 ---
 

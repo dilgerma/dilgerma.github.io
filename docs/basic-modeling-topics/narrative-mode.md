@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Narrative Mode
+title: Narrative Mode - Event Modeling Toolkit for Miro
 description: "Narrative Mode is quite an interesting concept and allows you to leverage AI to translate your Event Model to natural language."
 ---
 

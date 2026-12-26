@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Context View
+title: Context View - Event Modeling Toolkit for Miro
 description: "The Context View shows you a hierarchical view of all Contexts on the Board. Linked Contexts become sub-contexts, allowing you to build hierarchical context"
 ---
 

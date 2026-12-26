@@ -1,13 +1,17 @@
 ---
 layout: docs
-title: Event Modeling Basics - Modeling with the EM-Studio
-description: "Learn how to navigate and use the core features of the EM-Studio. This guide covers the main interface tabs, views, and essential"
+title: Event Modeling Toolkit for Miro - Overview (Legacy)
+description: "Learn how to navigate and use the core features of the Event Modeling Toolkit for Miro. This guide covers the main interface tabs, views, and essential"
 ---
 
-# Event Modeling Toolkit
+# Event Modeling Toolkit for Miro
+
+<div class="info-box">
+  This section describes the older <strong>Event Modeling Toolkit</strong> plugin for <b>Miro</b>. For the EM-Studio web app, see <a href="/docs/setup/">Set up EM-Studio</a>.
+</div>
 
 <div class="topic-intro">
-<p>Learn how to navigate and use the core features of the EM-Studio. This guide covers the main interface tabs, views, and essential functionality you'll use every day.</p>
+<p>Learn how to navigate and use the core features of the Event Modeling Toolkit for Miro. This guide covers the main interface tabs, views, and essential functionality you'll use every day.</p>
 </div>
 
 ## Tooling

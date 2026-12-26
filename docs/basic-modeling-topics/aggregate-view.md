@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Aggregate View
+title: Aggregate View - Event Modeling Toolkit for Miro
 description: "The Aggregate View gives you a quick overview of the currently defined Aggregates (or Streams) and which Events belong to them."
 ---
 

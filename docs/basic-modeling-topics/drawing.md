@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Screen Drawing - Event Modeling Toolkit for Miro
 description: "Using the Screen Drawer allows you to quickly draw screens using a simple Drawing Tool."
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Spec View
+title: Spec View - Event Modeling Toolkit for Miro
 description: "Use this View to define Given / When / Thens in the Scenario Editor."
 ---
 

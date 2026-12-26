@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: AI Chat View
+title: AI Chat View - Event Modeling Toolkit for Miro
 description: "Chat with your Model using AI. For this to work, your model needs to be \"sliced\", and the slices need to be assigned to a context."
 ---
 

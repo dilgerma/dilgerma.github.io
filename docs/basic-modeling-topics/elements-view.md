@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Elements View
+title: Elements View - Event Modeling Toolkit for Miro
 description: "Use this View to place new Elements on your canvas, either by clicking them, dragging them onto the Canvas, or by selecting an element and placing it"
 ---
 

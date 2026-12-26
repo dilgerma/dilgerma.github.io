@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Code View
+title: Code View - Event Modeling Toolkit for Miro
 description: "Use this View to export an existing Model to JSON, Toon or Markdown."
 ---
 

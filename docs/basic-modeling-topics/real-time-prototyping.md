@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Slice View
+title: Real Time Prototyping - Event Modeling Toolkit for Miro
 description: "The EM-Studio allows you to export running Prototypes directly from your Model."
 ---
 

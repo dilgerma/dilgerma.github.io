@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: Data Trail View
+title: Data Trail View - Event Modeling Toolkit for Miro
 description: "Data Trail allows you to quickly find out where information originates. Trace data as it flows through screens, commands, and events."
 ---
 

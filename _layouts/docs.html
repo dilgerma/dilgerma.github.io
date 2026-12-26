@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+    <title>{% if page.title %}{{ page.title }}{% unless page.url == "/" %} | {{ site.brand }}{% endunless %}{% else %}{{ site.title }}{% endif %}</title>
 
     <!-- Meta Description -->
     <meta name="description" content="{% if page.description %}{{ page.description }}{% elsif page.subtitle %}{{ page.subtitle }}{% else %}{{ site.description }}{% endif %}">
@@ -27,7 +27,7 @@
     {% if page.featured_image %}
     <meta property="og:image" content="{{ site.url }}{{ page.featured_image | relative_url }}">
     {% endif %}
-    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:site_name" content="{{ site.brand }}">
     <meta property="og:locale" content="en_US">
 
     <!-- Twitter Card -->
@@ -72,7 +72,7 @@
       },
       "publisher": {
         "@type": "Organization",
-        "name": "{{ site.title }}",
+        "name": "{{ site.brand }}",
         "logo": {
           "@type": "ImageObject",
           "url": "{{ site.url }}{{ '/assets/images/nebulit.png' | relative_url }}"

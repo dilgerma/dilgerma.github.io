@@ -231,6 +231,17 @@ But none of that happens if you skip the hard part.
 
 The difference is that now, if you do that 75% right, the other 25% happens on autopilot.
 
+## Run the Loop Yourself with EM-Studio
+
+In [EM-Studio](https://app.eventmodelers.ai) the event model is the task list. Mark a slice as `Planned` on the board and start the loop in your project:
+
+```bash
+npx @eventmodelers/cli init   # pick your stack
+npx @eventmodelers/cli run    # build the planned slices
+```
+
+The agent takes a planned slice, implements it, runs the tests, commits and sets the slice to `Done`. The [setup guide]({{ '/docs/setup/' | relative_url }}) shows how to connect your board.
+
 ## The Learning
 
 In January 2024 in a webinar I said the Software Industry will change dramatically within 2 years. January 2026 I can say... that was even more dramatic than I thought. The software industry changes rapidly. Manually writing Code is no longer a profession... it's like writing on a typewriter. You can do it if you enjoy it, but hardly anyone will pay for it.

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Event Modeling - Make your Engineering Team AI Ready
+title: "EM-Studio: Event Modeling Tool with AI Code Generation"
 description: Build event-driven systems with visual Event Modeling - design, collaborate, and generate code from your event models with AI coding agents.
-keywords: event modeling, event-driven architecture, miro toolkit, event sourcing, visual modeling, software design, collaborative modeling, code generation, AI integration
+keywords: event modeling, event-driven architecture, EM-Studio, event modeling tool, MCP server, event sourcing, visual modeling, software design, collaborative modeling, code generation, AI integration
 author: Martin Dilger
 featured_image: /assets/images/board_history.png
 ---
@@ -27,7 +27,8 @@ featured_image: /assets/images/board_history.png
   </div>
   <div class="lp-hero-inner">
     <span class="lp-badge">Event Modeling for teams that build with AI agents</span>
-    <h1>Your team marks a slice ready. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</h1>
+    <h1>EM-Studio, the Event Modeling tool for teams and AI agents</h1>
+    <p class="lp-hero-slogan">Your team marks a slice ready. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</p>
     <figure class="lp-hero-quote">
       <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
       <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>

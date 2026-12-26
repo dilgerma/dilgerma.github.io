@@ -26,6 +26,12 @@
           </a>
       </li>
       <li>
+          <a href="{{ '/docs/mcp-server' | relative_url }}"
+             {% if page.url == '/docs/mcp-server/' %}class="active"{% endif %}>
+          MCP Server
+          </a>
+      </li>
+      <li>
           <a href="{{ '/docs/how_to_get_a_license' | relative_url }}"
              {% if page.url == '/docs/how_to_get_a_license' or page.url == '/docs/how_to_get_a_license.html' %}class="active"{% endif %}>
           How to get a License
@@ -40,9 +46,15 @@
     <li>
       <a href="{{ '/docs/basic-modeling' | relative_url }}"
          {% if page.url contains '/docs/basic-modeling' %}class="active"{% endif %}>
-        Event Modeling Toolkit
+        Event Modeling Toolkit for Miro (Legacy)
       </a>
       <ul class="nav-submenu">
+        <li>
+          <a href="{{ '/docs/miro-toolkit-setup' | relative_url }}"
+             {% if page.url == '/docs/miro-toolkit-setup/' %}class="active"{% endif %}>
+            Setup in Miro
+          </a>
+        </li>
         <li>
           <a href="{{ '/docs/basic-modeling-topics/overview' | relative_url }}"
              {% if page.url contains '/docs/basic-modeling-topics/overview' %}class="active"{% endif %}>

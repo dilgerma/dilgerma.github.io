@@ -1,6 +1,6 @@
 ---
 layout: docs
-title: AI Configuration
+title: Extending an Existing Model with AI - Event Modeling Toolkit for Miro
 description: "Instead of modeling from scratch, it is also possible to extend an existing model with AI."
 ---
 

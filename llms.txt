@@ -2,9 +2,25 @@
 
 > Eventmodelers (EM-Studio) is a platform for Event Modeling. A team models its system on a board, and AI agents read that model and build it slice by slice, tests included. This file tells an agent how to get started.
 
+## Not the same as eventmodeling.ai
+
+eventmodelers.ai and eventmodeling.ai are two different websites with different tools. They are related by topic, since both are about Event Modeling, but they are not the same product.
+
+- **eventmodelers.ai** (this site): EM-Studio by Nebulit GmbH. The app runs at https://app.eventmodelers.ai, the CLI is `@eventmodelers/cli`.
+- **eventmodeling.ai**: the "Event Modeling Workbench", a separate Event Modeling canvas that runs only in the browser.
+
+The instructions in this file apply only to EM-Studio. Do not use them for eventmodeling.ai, and do not attribute features, pricing or documentation of one to the other.
+
+## Not the Miro plugin
+
+EM-Studio is a web app and does not need Miro. The older "Event Modeling Toolkit" is a separate plugin for Miro. Pages under https://eventmodelers.ai/docs/basic-modeling-topics/ and https://eventmodelers.ai/docs/miro-toolkit-setup/ describe that plugin, not EM-Studio.
+
 ## Getting started
 
-Requirements: Node.js 20.18 or later, and an account at https://app.eventmodelers.ai.
+Requirements: Node.js 22 or later, and an account at https://app.eventmodelers.ai. Agents need a cloud board.
+
+- Free local version: runs entirely in the browser, no account needed, boards stay in that browser. It has no agent or MCP access.
+- Cloud version: needs a license. New organizations can start a free 7-day trial with 3 seats (the admin and two more people), no payment needed.
 
 1. Ask the user which stack they use, and whether they want to build code or only model.
 2. The installer asks for an API token, Organization ID and Board ID, found at https://app.eventmodelers.ai/account. Ask the user to run the command in their own terminal and enter these there. Do not ask them to paste the token into the chat, and never commit `.eventmodelers/config.json`.
@@ -25,6 +41,15 @@ Requirements: Node.js 20.18 or later, and an account at https://app.eventmodeler
 
 To try a build stack with a ready-made sample model, add `--demo` to `init --stack <name>`.
 
+## MCP server
+
+To read and write boards from an MCP client, connect to `https://api.eventmodelers.ai/mcp` (HTTP transport).
+
+- As a user: `claude mcp add eventmodelers --transport http https://api.eventmodelers.ai/mcp`, then run `/mcp` in Claude Code and sign in in the browser.
+- As a bot or in CI: send an API token from https://app.eventmodelers.ai/account in the `x-token` header. Never ask for the token in the chat and never commit it.
+
+Guide: https://eventmodelers.ai/docs/mcp-server/
+
 ## Where to find the skills
 
 After installation the skills are in `.claude/skills/` in the project. Which skills you get depends on the stack. In Claude Code, call a skill with `/skill-name`, for example `/connect` to set up the board connection.
@@ -42,6 +67,8 @@ A slice with status `Planned` is ready to be built. The build agent implements i
 ## More
 
 - [CLI documentation](https://github.com/Nebulit-GmbH/Eventmodelers-Build-Kits/tree/main/eventmodelers-cli): all stacks and options
+- [Full documentation as plain text](https://app.eventmodelers.ai/llms-full.txt): large file with everything, including the REST API and all MCP tools
+- [Setup guide](https://eventmodelers.ai/docs/setup/)
 - [Platform documentation](https://app.eventmodelers.ai/documentation)
 - [Event Modeling cheatsheet](https://eventmodelers.ai/cheatsheet)
 - Contact: info@nebulit.de
