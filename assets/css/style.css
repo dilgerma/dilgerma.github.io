@@ -143,6 +143,8 @@
   border-radius: 0.2em;
 }
 
+.lp-hero-highlight-ready { background: #bbf7d0; }
+
 .lp-hero p {
   font-size: 1.25rem;
   color: rgba(30,34,53,0.68);

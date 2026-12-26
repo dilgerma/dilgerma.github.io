@@ -26,9 +26,9 @@ featured_image: /assets/images/board_history.png
     </div>
   </div>
   <div class="lp-hero-inner">
-    <span class="lp-badge">Event Modeling for teams that build with AI agents</span>
+    <span class="lp-badge">Backed by the Event Modeling Community</span>
     <h1>EM-Studio, the Event Modeling tool for teams and AI agents</h1>
-    <p class="lp-hero-slogan">Your team marks a slice ready. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</p>
+    <p class="lp-hero-slogan">Your team marks a slice <span class="lp-hero-highlight lp-hero-highlight-ready">ready</span>. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</p>
     <figure class="lp-hero-quote">
       <blockquote>“Development in our project has become boring. That's the biggest compliment I can give it.”</blockquote>
       <figcaption>Christian Lischnig, <strong>DCCS</strong> · <a href="{{ '/case-studies' | relative_url }}">Read how they work</a></figcaption>
@@ -39,7 +39,6 @@ featured_image: /assets/images/board_history.png
       <a href="{{ '/workshops' | relative_url }}" class="lp-btn-secondary">Join a Workshop</a>
     </div>
     <p class="lp-hero-alt"><a href="#pricing">See plans</a> · <a href="https://app.eventmodelers.ai">Try EM-Studio for free</a> · <a href="{{ '/docs/how-it-works' | relative_url }}">How it works</a></p>
-    <p class="lp-hero-community-badge">Backed by the Event Modeling Community.<br>100% Event Modeling.</p>
   </div>
 </section>
 
