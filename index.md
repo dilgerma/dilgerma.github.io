@@ -26,7 +26,7 @@ featured_image: /assets/images/board_history.png
     </div>
   </div>
   <div class="lp-hero-inner">
-    <span class="lp-badge">Backed by the Event Modeling Community</span>
+    <span class="lp-badge">Built with the Event Modeling Community</span>
     <h1>EM-Studio, the Event Modeling tool where Teams &amp; Agents collaborate</h1>
     <p class="lp-hero-slogan">Your team marks a slice <span class="lp-hero-highlight lp-hero-highlight-ready">ready</span>. Agents deliver the <span class="lp-hero-highlight">pull request</span>.</p>
     <figure class="lp-hero-quote">
