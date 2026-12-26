@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-26' | relative_url }}" class="daily-card daily-card--agents">
+      <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Dec 26</span></div>
+      <div class="daily-card-body">
+        <h3>What would happen if</h3>
+        <p>The coverage check asks about edge cases, chapters become cards, and a second agent steps in.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/week-2026-12-25' | relative_url }}" class="daily-card daily-card--week">
       <div class="daily-card-bar"><span>Weekly</span><span class="daily-card-date">Dec 21 &ndash; 25</span></div>
       <div class="daily-card-body">
