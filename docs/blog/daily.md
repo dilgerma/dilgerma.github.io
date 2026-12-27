@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-27' | relative_url }}" class="daily-card daily-card--modeling">
+      <div class="daily-card-bar"><span>Screens</span><span class="daily-card-date">Dec 27</span></div>
+      <div class="daily-card-body">
+        <h3>Screens that look like your app</h3>
+        <p>Your own stylesheets on HTML screens, and templates that new screens start from.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-26' | relative_url }}" class="daily-card daily-card--agents">
       <div class="daily-card-bar"><span>Agents</span><span class="daily-card-date">Dec 26</span></div>
       <div class="daily-card-body">
