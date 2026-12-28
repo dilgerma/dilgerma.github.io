@@ -4,7 +4,6 @@
 
 10-learnings-from-10-years-microservice-development:
   - choreography-orchestration-newsletter
-  - code-reuse-newsletter
   - code-reuse-problem
 
 300-column-database-legacy:
@@ -14,7 +13,6 @@
 
 80-percent-planning:
   - 10-learnings-from-10-years-microservice-development
-  - code-reuse-newsletter
   - code-reuse-problem
 
 aggregate-state-projections:
@@ -29,7 +27,6 @@ aggregates-sagas-concurrency:
 
 ai-agents-brooks-law-coupling:
   - ai-event-modeling-enabler
-  - code-reuse-newsletter
   - code-reuse-problem
 
 ai-event-modeling-enabler:
@@ -47,13 +44,7 @@ choreography-orchestration-newsletter:
   - ai-event-modeling-enabler
   - cqrs-real-world-architecture
 
-code-reuse-newsletter:
-  - code-reuse-problem
-  - 10-learnings-from-10-years-microservice-development
-  - ai-agents-brooks-law-coupling
-
 code-reuse-problem:
-  - code-reuse-newsletter
   - 10-learnings-from-10-years-microservice-development
   - ai-agents-brooks-law-coupling
 
@@ -74,13 +65,7 @@ cqrs-real-world-architecture:
 
 documenting-legacy-systems-event-modeling:
   - 300-column-database-legacy
-  - documenting-software-with-event-modeling
   - dont-rewrite-legacy-system
-
-documenting-software-with-event-modeling:
-  - ai-event-modeling-enabler
-  - documenting-legacy-systems-event-modeling
-  - event-modeling-anti-patterns
 
 dont-rewrite-legacy-system:
   - 300-column-database-legacy
@@ -128,8 +113,6 @@ event-sourcing-when-not-to:
   - event-sourcing-misconceptions
 
 eventmodeling-with-given-when-then:
-  - modeling-branches-newsletter
-  - documenting-software-with-event-modeling
   - modeling-branches
 
 integrating-legacy-systems-cdc:
@@ -143,7 +126,6 @@ internal-fixprice-model:
   - 80-percent-planning
 
 maintainable-models-newsletter:
-  - documenting-software-with-event-modeling
   - event-modeling-anti-patterns
   - seven-event-modeling-insights
 
@@ -158,22 +140,10 @@ modeling-asynchronous-processes-with-event-modeling:
   - 300-column-database-legacy
 
 modeling-branches:
-  - modeling-branches-newsletter
   - eventmodeling-with-given-when-then
-  - 300-column-database-legacy
-
-modeling-branches-newsletter:
-  - eventmodeling-with-given-when-then
-  - modeling-branches
   - 300-column-database-legacy
 
 modeling-external-systems:
-  - modeling-external-systems-newsletter
-  - 300-column-database-legacy
-  - ai-event-modeling-enabler
-
-modeling-external-systems-newsletter:
-  - modeling-external-systems
   - 300-column-database-legacy
   - ai-event-modeling-enabler
 
@@ -190,7 +160,6 @@ planning-software-slices:
 productive-builder-focus-software-developer:
   - ai-agents-brooks-law-coupling
   - ai-event-modeling-enabler
-  - documenting-software-with-event-modeling
 
 protecting-systems-seismic-shifts:
   - cqrs-real-world-architecture
@@ -204,13 +173,11 @@ red-sticky-notes-knowledge-gaps:
 
 seven-event-modeling-insights:
   - 10-learnings-from-10-years-microservice-development
-  - documenting-software-with-event-modeling
   - event-modeling-anti-patterns
 
 show-me-the-coupling:
   - 10-learnings-from-10-years-microservice-development
   - ai-agents-brooks-law-coupling
-  - code-reuse-newsletter
 
 software-hard-to-estimate-easy-to-plan:
   - planning-software-slices

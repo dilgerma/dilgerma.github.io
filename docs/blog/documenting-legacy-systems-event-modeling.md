@@ -194,11 +194,11 @@ Want to talk through how Event Modeling could work for your team or project? Let
         <span class="related-post-meta">Legacy Systems • November 2025</span>
       </div>
     </a>
-    <a href="{{ '/docs/blog/documenting-software-with-event-modeling' | relative_url }}" class="related-post-card">
+    <a href="{{ '/docs/event-modeling/' | relative_url }}" class="related-post-card">
       <div class="related-post-content">
-        <h3>Documenting Software with Event Modeling</h3>
-        <p>Creating living documentation with Event Modeling</p>
-        <span class="related-post-meta">Event Modeling • November 2025</span>
+        <h3>What is Event Modeling? The Complete Guide</h3>
+        <p>The building blocks, the 4 patterns, a worked example and how to run a workshop</p>
+        <span class="related-post-meta">Event Modeling • Guide</span>
       </div>
     </a>
     <a href="{{ '/docs/blog/dont-rewrite-legacy-system' | relative_url }}" class="related-post-card">
@@ -213,7 +213,7 @@ Want to talk through how Event Modeling could work for your team or project? Let
 
 ## Links
 
-(1) [Documenting Software with Event Modeling](/docs/blog/documenting-software-event-modeling)
+(1) [What is Event Modeling? The Complete Guide](/docs/event-modeling/)
 
 (2) [What is Event Modeling?](https://eventmodeling.org/posts/what-is-event-modeling/) by Adam Dymitruk
 

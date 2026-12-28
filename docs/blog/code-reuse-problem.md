@@ -8,6 +8,8 @@ category: Software Architecture & Design
 keywords: code reuse, DRY principle, coupling, DTO sharing, software design, code duplication, architecture decisions, bounded contexts
 featured_image: /assets/images/blog/code-reuse-problem.png
 tags: [design-principles, coupling, architecture, dry-principle, best-practices]
+redirect_from:
+  - /docs/blog/code-reuse-newsletter/
 ---
 
 <div class="blog-post" markdown="1">
@@ -133,11 +135,11 @@ Want to talk through how Event Modeling could work for your team or project? Let
 <section class="related-posts">
   <h2>Related Articles</h2>
   <div class="related-posts-grid">
-    <a href="{{ '/docs/blog/code-reuse-newsletter' | relative_url }}" class="related-post-card">
+    <a href="{{ '/docs/event-modeling/' | relative_url }}" class="related-post-card">
       <div class="related-post-content">
-        <h3>The Code Reuse Problem Newsletter</h3>
-        <p>Why code reuse often creates more problems than it solves</p>
-        <span class="related-post-meta">Software Design • November 2025</span>
+        <h3>What is Event Modeling? The Complete Guide</h3>
+        <p>The building blocks, the 4 patterns, a worked example and how to run a workshop</p>
+        <span class="related-post-meta">Event Modeling • Guide</span>
       </div>
     </a>
     <a href="{{ '/docs/blog/10-learnings-from-10-years-microservice-development' | relative_url }}" class="related-post-card">

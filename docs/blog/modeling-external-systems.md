@@ -8,6 +8,8 @@ category: Event Modeling & System Design
 keywords: external systems modeling, black box modeling, API calls, information flow, event modeling patterns, system boundaries, integration modeling, external APIs, system design, architecture decisions
 featured_image: /assets/images/blog/modeling-external-systems.png
 tags: [event-modeling, external-systems, api-modeling, black-box, information-flow, system-boundaries, integration]
+redirect_from:
+  - /docs/blog/modeling-external-systems-newsletter/
 ---
 
 <div class="blog-post" markdown="1">
@@ -147,10 +149,10 @@ Want to talk through how Event Modeling could work for your team or project? Let
 <section class="related-posts">
   <h2>Related Articles</h2>
   <div class="related-posts-grid">
-    <a href="{{ '/docs/blog/modeling-external-systems-newsletter' | relative_url }}" class="related-post-card">
+    <a href="{{ '/docs/blog/event-modeling-anti-patterns' | relative_url }}" class="related-post-card">
       <div class="related-post-content">
-        <h3>Modeling External Systems Newsletter</h3>
-        <p>Best practices for modeling external integrations</p>
+        <h3>Event Modeling Anti-Patterns</h3>
+        <p>Common mistakes to avoid when using Event Modeling</p>
         <span class="related-post-meta">Event Modeling • November 2025</span>
       </div>
     </a>

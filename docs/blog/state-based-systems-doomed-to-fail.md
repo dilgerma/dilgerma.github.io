@@ -186,7 +186,7 @@ tags: [architecture, event-modeling, ddd, software-design, technical-debt]
     <p>There is also a <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID" target="_blank">video on YouTube</a> available covering these concepts.</p>
 
     <h2>Next Steps</h2>
-    <p>Ready to explore an alternative approach? Learn how <a href="{{ '/docs/event-modeling' | relative_url }}">Event Modeling</a> provides the flexibility to serve multiple use cases without the trade-offs inherent in state-based design.</p>
+    <p>Ready to explore an alternative approach? Learn how <a href="{{ '/docs/event-modeling/' | relative_url }}">Event Modeling</a> provides the flexibility to serve multiple use cases without the trade-offs inherent in state-based design.</p>
 
 <div class="course-cta" markdown="1">
 ### Hands-On Event Modeling Workshop

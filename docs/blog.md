@@ -522,38 +522,8 @@ author: Martin Dilger
       </div>
     </a>
 
-    <a href="{{ '/docs/blog/code-reuse-newsletter' | relative_url }}" class="blog-tile">
-      <div class="blog-tile-image">
-        <img src="{{ '/assets/images/blog/code-reuse-newsletter.png' | relative_url }}" alt="The Problem with Code Reuse">
-      </div>
-      <div class="blog-tile-content">
-        <h3>The Problem with Code Reuse - Why DRY Isn't Always the Answer</h3>
-        <p class="blog-tile-subtitle">Why DRY isn't always the answer and preventing coupling is more important than code reuse</p>
-        <p class="blog-tile-meta">November 30, 2025 • 10 min read • Architecture & Design</p>
-      </div>
-    </a>
 
-    <a href="{{ '/docs/blog/modeling-branches-newsletter' | relative_url }}" class="blog-tile">
-      <div class="blog-tile-image">
-        <img src="{{ '/assets/images/blog/modeling-branches-newsletter.png' | relative_url }}" alt="Modeling Branches">
-      </div>
-      <div class="blog-tile-content">
-        <h3>How to Model Branches in Event Modeling - Linearize Your Conditional Flows</h3>
-        <p class="blog-tile-subtitle">Linearize your conditional flows using Given/When/Then and maintain clear, readable models</p>
-        <p class="blog-tile-meta">November 30, 2025 • 8 min read • Event Modeling & Patterns</p>
-      </div>
-    </a>
 
-    <a href="{{ '/docs/blog/modeling-external-systems-newsletter' | relative_url }}" class="blog-tile">
-      <div class="blog-tile-image">
-        <img src="{{ '/assets/images/blog/external-systems-newsletter.png' | relative_url }}" alt="Modeling External Systems">
-      </div>
-      <div class="blog-tile-content">
-        <h3>How to Model External Systems - Information Flow vs Implementation</h3>
-        <p class="blog-tile-subtitle">Understanding information flow vs implementation when modeling external APIs and services in Event Modeling</p>
-        <p class="blog-tile-meta">November 30, 2025 • 8 min read • Event Modeling & Integration</p>
-      </div>
-    </a>
 
     <a href="{{ '/docs/blog/messaging-lesson-history' | relative_url }}" class="blog-tile">
       <div class="blog-tile-image">
@@ -808,11 +778,11 @@ author: Martin Dilger
       </div>
     </a>
 
-    <a href="{{ '/docs/blog/documenting-software-with-event-modeling' | relative_url }}" class="blog-tile">
+    <a href="{{ '/docs/event-modeling/' | relative_url }}" class="blog-tile">
       <div class="blog-tile-content">
-        <h3>Documenting Software with Event Modeling</h3>
-        <p class="blog-tile-subtitle">One of the most important tools for documenting and developing complex software systems</p>
-        <p class="blog-tile-meta">October 2023 • 12 min read • Event Modeling</p>
+        <h3>What is Event Modeling? The Complete Guide</h3>
+        <p class="blog-tile-subtitle">The building blocks, the 4 patterns, a worked example, and how to run your first workshop</p>
+        <p class="blog-tile-meta">Guide • 12 min read • Event Modeling</p>
       </div>
     </a>
 

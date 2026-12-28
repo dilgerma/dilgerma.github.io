@@ -166,9 +166,9 @@ Want to talk through how Event Modeling could work for your team or project? Let
         <span class="related-post-meta">AI & Software • November 2025</span>
       </div>
     </a>
-    <a href="{{ '/docs/blog/code-reuse-newsletter' | relative_url }}" class="related-post-card">
+    <a href="{{ '/docs/blog/code-reuse-problem' | relative_url }}" class="related-post-card">
       <div class="related-post-content">
-        <h3>The Code Reuse Problem Newsletter</h3>
+        <h3>The Code Reuse Problem</h3>
         <p>Why code reuse often creates more problems than it solves</p>
         <span class="related-post-meta">Software Design • November 2025</span>
       </div>

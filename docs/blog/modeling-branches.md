@@ -8,6 +8,8 @@ category: Event Modeling & Business Rules
 keywords: event modeling branches, business rules, conditional logic, linear flow, information flow, event modeling patterns, workflow branching, business logic modeling, decision flows, modeling techniques
 featured_image: /assets/images/blog/modeling-branches.png
 tags: [event-modeling, business-rules, branching, linear-flow, conditional-logic, workflow, decision-modeling]
+redirect_from:
+  - /docs/blog/modeling-branches-newsletter/
 ---
 
 <div class="blog-post" markdown="1">
@@ -125,10 +127,10 @@ Want to talk through how Event Modeling could work for your team or project? Let
 <section class="related-posts">
   <h2>Related Articles</h2>
   <div class="related-posts-grid">
-    <a href="{{ '/docs/blog/modeling-branches-newsletter' | relative_url }}" class="related-post-card">
+    <a href="{{ '/docs/blog/event-modeling-anti-patterns' | relative_url }}" class="related-post-card">
       <div class="related-post-content">
-        <h3>Modeling Branches Newsletter</h3>
-        <p>Techniques for modeling conditional flows</p>
+        <h3>Event Modeling Anti-Patterns</h3>
+        <p>Common mistakes to avoid when using Event Modeling</p>
         <span class="related-post-meta">Event Modeling • November 2025</span>
       </div>
     </a>

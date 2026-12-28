@@ -231,7 +231,7 @@ tags: [legacy-systems, modernization, refactoring, architecture, technical-debt,
     <p>Make sure you have one.</p>
 
     <h2>Next Steps</h2>
-    <p>Ready to explore how Event Modeling can help you modernize your legacy system? Learn how <a href="{{ '/docs/event-modeling' | relative_url }}">Event Modeling</a> provides the transparency you need to make informed decisions about your modernization strategy.</p>
+    <p>Ready to explore how Event Modeling can help you modernize your legacy system? Learn how <a href="{{ '/docs/event-modeling/' | relative_url }}">Event Modeling</a> provides the transparency you need to make informed decisions about your modernization strategy.</p>
 
 <div class="course-cta" markdown="1">
 ### Hands-On Event Modeling Workshop
