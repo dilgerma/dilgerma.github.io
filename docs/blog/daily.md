@@ -14,10 +14,11 @@ author: Martin Dilger
 <section class="daily-feed">
   <div class="daily-feed-grid">
     <a href="{{ '/docs/blog/daily/2026-12-29' | relative_url }}" class="daily-card daily-card--modeling">
-      <div class="daily-card-bar"><span>Prototypes</span><span class="daily-card-date">Dec 29</span></div>
+      <span class="daily-card-badge">Big One</span>
+      <div class="daily-card-bar"><span>Screens</span><span class="daily-card-date">Dec 29</span></div>
       <div class="daily-card-body">
-        <h3>The prototype wears it too</h3>
-        <p>Your stylesheets follow the screen into the prototype and the generated app.</p>
+        <h3>One look, from mockup to app</h3>
+        <p>Store your stylesheets once. Screens, agents, prototypes and the generated app load them.</p>
         <span class="daily-card-more">Read &rarr;</span>
       </div>
     </a>
