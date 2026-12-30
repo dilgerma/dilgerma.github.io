@@ -13,6 +13,14 @@ author: Martin Dilger
 
 <section class="daily-feed">
   <div class="daily-feed-grid">
+    <a href="{{ '/docs/blog/daily/2026-12-30' | relative_url }}" class="daily-card daily-card--platform">
+      <div class="daily-card-bar"><span>Build Kits</span><span class="daily-card-date">Dec 30</span></div>
+      <div class="daily-card-body">
+        <h3>See the code before you build it</h3>
+        <p>One event model, 17 build kits, and the code each of them writes. Also for your own board.</p>
+        <span class="daily-card-more">Read &rarr;</span>
+      </div>
+    </a>
     <a href="{{ '/docs/blog/daily/2026-12-29' | relative_url }}" class="daily-card daily-card--modeling">
       <span class="daily-card-badge">Big One</span>
       <div class="daily-card-bar"><span>Screens</span><span class="daily-card-date">Dec 29</span></div>
