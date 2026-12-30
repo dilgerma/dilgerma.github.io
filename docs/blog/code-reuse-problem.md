@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: The Problem with Code Reuse - Why DRY Isn't Always the Answer
+seo_title: "The Problem with Code Reuse: When DRY Is Wrong"
 description: Should we reuse simple classes like DTOs across the system? Ten years ago, my answer would have been Yes. Today, my perspective has shifted on DRY and coupling.
 author: Martin Dilger
 date: 2025-11-29

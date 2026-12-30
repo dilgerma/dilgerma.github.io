@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: CQRS in Action - A Real World Simple Architecture
+seo_title: "CQRS Example: A Simple Real-World Architecture"
 description: How event sourcing and CQRS provide the flexibility to adapt and grow your system without mental tax. Real-world CQRS architecture patterns.
 author: Martin Dilger
 date: 2025-11-27
 category: CQRS & Architecture
 keywords: CQRS, event sourcing, CQRS architecture, command query separation, read models, write models, CQRS patterns, system flexibility
-featured_image: /assets/images/blog/cqrs-architecture.png
+featured_image: /assets/images/blog/cqrs-in-action.png
 tags: [cqrs, event-sourcing, architecture, patterns, scalability]
 ---
 

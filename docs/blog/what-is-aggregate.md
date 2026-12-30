@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: What is an Aggregate - and why I hate this question
+seo_title: "What Is an Aggregate in DDD and Event Sourcing?"
 description: Understanding Aggregates through the lens of consistency and use cases, not objects. A practical guide to one of event sourcing's trickiest concepts.
 author: Martin Dilger
 date: November 29, 2025

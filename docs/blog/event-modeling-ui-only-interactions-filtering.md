@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: How to Model UI-Only Interactions in Event Modeling - A Filtering Example
-description: Not every screen interaction needs a Command and an Event. Here's how to model filtering as a UI-only interaction using Multi-Screen Views, HTML mockups, and Given/When/Then.
+seo_title: "How to Model UI Filtering in Event Modeling (Example)"
+description: "Not every screen interaction needs a Command and an Event. How to model filtering with Multi-Screen Views, HTML mockups and Given/When/Then."
 author: Martin Dilger
 date: 2026-07-31
 category: Event Modeling & Process

@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "I Replaced Our CRM With a Custom Solution in One Day"
-description: We paid for a SaaS CRM, used 20% of it, and still had to bend that 20% to fit. On one meeting-free day I cancelled the license, modeled a replacement in the morning, let four agents build it in the afternoon, and had it running with all our data by evening.
+seo_title: "Build Your Own CRM with AI: How We Did It in One Day"
+description: "We cancelled our SaaS CRM, modeled a replacement in the morning, let four agents build it in the afternoon and had it running by evening."
 author: Martin Dilger
 date: 2026-11-08
 category: AI & Event Modeling

@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Why Kartographing Your Legacy System is the Best Investment You'll Ever Make
-description: Skipping the kartographing phase will cost you 10x later. Learn how to map your legacy system using Event Modeling and AI to avoid expensive modernization mistakes.
+seo_title: "Legacy System Mapping: Why to Map Before You Modernize"
+description: "Skipping the mapping phase will cost you 10x later. How to map your legacy system with Event Modeling and AI before you modernize."
 author: Martin Dilger
 date: 2025-12-21
 category: Legacy Modernization

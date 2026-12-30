@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "Inverse Event Modeling: Building the Model From the Code"
-description: Event Modeling usually comes before the code. For teams with existing systems, you can turn it around - the model gets built from the code, and AI keeps it true. Here's how Inverse Event Modeling works, and why detecting drift is nothing technical.
+seo_title: "Inverse Event Modeling: Create Event Models from Code"
+description: "Inverse Event Modeling builds the Event Model from existing code, and AI keeps it true. How it works, and why detecting drift is nothing technical."
 author: Martin Dilger
 date: 2026-10-04
 category: AI & Event Modeling

@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Reliably planning software with slices
+seo_title: "Software Roadmap Planning with Slices, Not Story Points"
 description: How Event Modeling and Slices provide transparent, data-driven roadmap planning - making software planning reliable and predictable.
 author: Martin Dilger
 date: November 29, 2025

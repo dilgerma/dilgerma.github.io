@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: How to protect your system against seismic shifts
+seo_title: "Building Adaptable Systems with Event Sourcing"
 description: Building adaptable systems with Event Sourcing and isolated slices - protect your architecture from unexpected business changes and market shifts.
 author: Martin Dilger
 date: November 29, 2025
 category: Event Sourcing & Architecture
 keywords: adaptable systems, event sourcing, system resilience, architecture isolation, seismic shifts, business change, architectural flexibility, isolated slices, system protection, evolutionary architecture
-featured_image: /assets/images/blog/protecting-systems-seismic-shifts.png
+featured_image: /assets/images/blog/software-engineering-planning.png
 tags: [event-sourcing, adaptability, resilience, architecture, isolated-slices, business-change, flexibility]
 ---
 

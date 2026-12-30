@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: Choreography or Orchestration? The TODO List Pattern Alternative
+seo_title: "Choreography vs Orchestration: The TODO List Pattern"
 description: A simpler third option for coordinating distributed processes that's easier to debug and maintain. Learn the TODO List Pattern for process coordination.
 author: Martin Dilger
 date: 2025-11-30
 category: Event Modeling & Architecture
 keywords: choreography, orchestration, distributed systems, process coordination, sagas, event-driven architecture, TODO list pattern, microservices patterns
-featured_image: /assets/images/blog/choreography-orchestration.png
+featured_image: /assets/images/blog/choreography-orchestration-newsletter.png
 tags: [distributed-systems, patterns, architecture, event-modeling, coordination]
 ---
 

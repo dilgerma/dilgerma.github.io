@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "E.V.E - Event Modeling, Vertical Slices and Event Sourcing ( with a real example )"
-description: A parking garage built with BDD looks perfect - until management asks for online payments. What happens when the same system is modeled with Event Modeling, Vertical Slices and Event Sourcing (EVE)?
+seo_title: "Event Modeling, Vertical Slices and Event Sourcing Example"
+description: "A parking garage built with BDD looks perfect until management asks for online payments. The same system with Event Modeling, slices and events."
 author: Martin Dilger
 date: 2026-11-18
 category: Event Sourcing & Architecture

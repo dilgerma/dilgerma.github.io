@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: How to Keep Your Models Maintainable Over Time
+seo_title: "How to Keep Event Models Maintainable as They Grow"
 description: Practical strategies to keep Event Models stable and manageable as they grow and evolve - ensuring long-term maintainability and clarity.
 author: Martin Dilger
 date: November 30, 2025
 category: Event Modeling & Maintenance
 keywords: event model maintenance, software maintainability, model evolution, event modeling best practices, sustainable modeling, model stability, long-term architecture, model management, evolutionary design, architecture maintenance
-featured_image: /assets/images/blog/maintainable-models.png
+featured_image: /assets/images/blog/maintainable-models-newsletter.png
 tags: [event-modeling, maintainability, best-practices, model-evolution, sustainability, long-term-architecture, model-management]
 ---
 

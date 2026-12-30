@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: CDC is What You Do When You're Not Allowed to Use Event Sourcing
-description: Teams willingly embrace CDC's complexity but reject Event Sourcing as too complicated. What's really going on? Understanding the familiarity trap and why intent matters.
+seo_title: "CDC vs Event Sourcing: What's the Difference?"
+description: "Teams embrace the complexity of CDC but reject Event Sourcing as too complicated. What sets them apart, and why intent matters."
 author: Martin Dilger
 date: December 11, 2025
 category: Event Sourcing & Architecture

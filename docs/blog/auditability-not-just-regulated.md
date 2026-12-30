@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Auditability is Not Just for Regulated Industries
+seo_title: "Auditability in Software: Not Just for Regulated Industries"
 description: You don't need Mark from compliance to care about auditability. Your system makes decisions every day — the only question is whether you're storing them.
 author: Martin Dilger
 date: 2026-03-28

@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: Integrating with Legacy Systems
+seo_title: "Legacy System Integration with Change Data Capture (CDC)"
 description: How Change Data Capture (CDC) unchains data from legacy systems - a practical guide to modern integration patterns and techniques.
 author: Martin Dilger
 date: November 29, 2025
 category: Legacy Integration & CDC
 keywords: change data capture, CDC, legacy systems, data integration, legacy integration, database integration, event streaming, data unchaining, system integration, modernization patterns
-featured_image: /assets/images/blog/integrating-legacy-systems-cdc.png
+featured_image: /assets/images/blog/system-design-architecture.png
 tags: [cdc, legacy-systems, integration, change-data-capture, data-streaming, modernization, system-integration]
 ---
 

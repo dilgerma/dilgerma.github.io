@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: How to Model Branches in Event Modeling - Linearize Your Conditional Flows
+seo_title: "How to Model Branches and Conditions in Event Modeling"
 description: Information follows business rules, not just left to right. Learn how to model branches while maintaining one linear flow in Event Modeling.
 author: Martin Dilger
 date: November 29, 2025

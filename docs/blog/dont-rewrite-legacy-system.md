@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: Please Don't Rewrite Your Legacy System
+seo_title: "Legacy System Rewrite? Why You Should Modernize Instead"
 description: Why your legacy codebase is a treasure trove of expensive knowledge and how to modernize without starting over - a practical guide to legacy evolution.
 author: Martin Dilger
 date: December 6, 2025
 category: Architecture
 keywords: legacy systems, system rewrite, legacy modernization, codebase evolution, technical debt, legacy knowledge, system migration, refactoring strategy, architectural evolution, legacy transformation
-featured_image: /assets/images/blog/dont-rewrite-legacy-system.png
+featured_image: /assets/images/blog/legacy-system-rewrite.png
 tags: [legacy-systems, modernization, refactoring, architecture, technical-debt, evolution, migration-strategy]
 ---
 

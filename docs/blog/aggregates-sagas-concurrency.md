@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Aggregates, Sagas and an unresolved concurrency issue
+seo_title: "Event Sourcing Bank Account Example: Aggregates and Sagas"
 description: How to model the Bank Account example - simplified without unnecessary complexity. Understanding aggregates, sagas, and handling concurrency in event sourcing.
 author: Martin Dilger
 date: 2025-11-29

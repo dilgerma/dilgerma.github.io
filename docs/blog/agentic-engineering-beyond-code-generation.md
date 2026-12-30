@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Rethinking Agentic Engineering - Code Is the Finish Line, Not the Start
-description: If you only focus on code generation with AI, you miss 90% of the value. Five ways to use agents across the entire software delivery process - from model review to code generation.
+seo_title: "Agentic Engineering: 5 Uses Beyond Code Generation"
+description: "If you only use AI for code generation, you miss 90% of the value. Five ways to use agents across software delivery, from model review to code."
 author: Martin Dilger
 date: 2026-04-04
 category: AI & Event Modeling

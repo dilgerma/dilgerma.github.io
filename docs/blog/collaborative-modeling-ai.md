@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Collaborative Modeling in the Age of AI
+seo_title: "Collaborative Modeling in the Age of AI"
 description: The clearer you make the What, the less likely you'll face nasty surprises. Learn how collaborative modeling enhances AI-driven development.
 author: Martin Dilger
 date: 2025-11-28

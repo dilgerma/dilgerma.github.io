@@ -41,6 +41,8 @@ Requirements: Node.js 22 or later, and an account at https://app.eventmodelers.a
 
 To try a build stack with a ready-made sample model, add `--demo` to `init --stack <name>`.
 
+To compare the stacks first, open the Build Kit Explorer at https://app.eventmodelers.ai/explorer. It shows the same event model next to the code each build kit writes for it.
+
 ## MCP server
 
 To read and write boards from an MCP client, connect to `https://api.eventmodelers.ai/mcp` (HTTP transport).

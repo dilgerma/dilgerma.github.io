@@ -1,12 +1,12 @@
 ---
 layout: docs
 title: "Modeling and Implementing Asynchronous Background Processes with Event Modeling"
+seo_title: "Asynchronous Processes with Event Modeling, Kotlin and Axon"
 description: From theory to practice - modeling and implementing automated background processes with Event Modeling, Kotlin, Spring Boot, and Axon Framework.
 author: Martin Dilger
 date: October 2023
 category: Event Modeling & Implementation
 keywords: asynchronous processes, background processes, event modeling implementation, Kotlin, Spring Boot, Axon Framework, automated processes, event sourcing, process automation, practical implementation
-featured_image: /assets/images/blog/modeling-asynchronous-processes.png
 tags: [event-modeling, asynchronous, background-processes, implementation, kotlin, spring-boot, axon-framework, automation]
 ---
 

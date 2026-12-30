@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Every Solution the AI Suggested Was Technically Correct — But Would Have Killed the Architecture
-description: The AI built everything I asked for — correctly. And every single decision would have been fatal. Here's the JSON blob, the sync nightmare, and how event sourcing saved the architecture.
+seo_title: "Vibe Coding and Architecture: When AI Code Goes Wrong"
+description: "The AI built everything I asked for, correctly, and every decision would have been fatal. How event sourcing saved the architecture."
 author: Martin Dilger
 date: 2026-03-28
 category: AI & Architecture

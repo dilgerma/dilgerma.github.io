@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: What Happens if You Run Claude-Code in a Loop? The RALPH Loop Explained
-description: The RALPH Loop isn't magic - it's Agile for AI. Learn why this technique works, how to use Event Modeling to define proper tasks, and why 75% of the work is still planning.
+seo_title: "The RALPH Loop Explained: Running Claude Code in a Loop"
+description: "The RALPH Loop isn't magic, it's Agile for AI. Why it works, how Event Modeling defines proper tasks, and why 75% of the work is still planning."
 author: Martin Dilger
 date: 2026-01-20
 category: AI & Architecture

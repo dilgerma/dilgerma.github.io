@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "The Protocol, Step 1 & 2: Get the Knowledge on the Board, Then Build the Timeline"
-description: A seven-step protocol for building maintainable software that lasts. Step 1 gathers the knowledge, Step 2 turns it into a timeline - and reveals the "Larry problem" hiding in your process.
+seo_title: "How to Start an Event Modeling Session: Steps 1 and 2"
+description: "A seven-step protocol for maintainable software. Step 1 gathers the knowledge, Step 2 builds the timeline and reveals hidden process problems."
 author: Martin Dilger
 date: 2026-04-14
 category: Event Modeling & Process

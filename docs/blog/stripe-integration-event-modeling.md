@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: How we implemented our Stripe Integration - 10 Slices, No Webhook Nightmares
-description: Our entire Stripe integration consists of 10 clean slices. No webhook nightmares, no 2am production bugs. Learn how event modeling first made our payment integration boring and reliable.
+seo_title: "Stripe Integration Architecture: 10 Slices, Clean Webhooks"
+description: "Our entire Stripe integration consists of 10 clean slices. How Event Modeling made payments boring and reliable, without webhook nightmares."
 author: Martin Dilger
 date: 2026-01-03
 category: Event Modeling & Implementation

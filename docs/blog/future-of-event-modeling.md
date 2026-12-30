@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "The Future of Event Modeling ( Event Modeling for the rest of us )"
-description: Not every team is ready for collaborative modeling as we teach it. Here's where I think Event Modeling is heading - fewer dogmas, more ways to get to a shared model, and simpler adoption.
+seo_title: "The Future of Event Modeling: Simpler Adoption for Teams"
+description: "Not every team is ready for collaborative modeling as we teach it. Where Event Modeling is heading: fewer dogmas and simpler adoption."
 author: Martin Dilger
 date: 2026-11-15
 category: Event Modeling & Adoption

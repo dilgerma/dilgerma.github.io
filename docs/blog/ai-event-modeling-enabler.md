@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: How Event Modeling Became the Perfect AI Enabler (And Why Vibe Coding Will Always Fail)
-description: AI is the accelerant. Event Modeling is the structure that makes it work. Learn how to go from idea to production in days using AI-enabled Event Modeling with flat cost curves.
+seo_title: "Event Modeling with AI: Why Vibe Coding Fails"
+description: "AI is the accelerant, Event Modeling is the structure that makes it work. How to go from idea to production in days with a flat cost curve."
 author: Martin Dilger
 date: 2025-11-28
 category: AI & Event Modeling

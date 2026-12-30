@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: The Sound of Software - Why the Best Systems Sound Like Symphonies
-description: Software is like musical notes flowing from left to right in an ordered way. When crafted well, they paint a beautiful melody, a clear picture. The best symphonies tell stories. Software is the same.
+seo_title: "The Sound of Software: Why Good Systems Tell a Story"
+description: "The best symphonies tell stories, and so does good software. Why most systems sound like one-man bands and how to craft a clear storyline."
 author: Martin Dilger
 date: December 31, 2025
 category: Event Modeling

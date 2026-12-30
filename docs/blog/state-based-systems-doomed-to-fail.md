@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: State-Based Systems Are Doomed to Fail
-description: Why adding features accelerates system decay and how understanding events changes everything. Learn why state-based design leads to inevitable rot and what you can do about it.
+seo_title: "State-Based Systems vs Event Sourcing: Why State Fails"
+description: "Why adding features accelerates the decay of state-based systems, how understanding events changes everything, and what you can do about it."
 author: Martin Dilger
 date: 2025-11-09
 category: Architecture

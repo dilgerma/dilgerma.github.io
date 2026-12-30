@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Should You Reuse Aggregate-State in Your Projections?
+seo_title: "Event Sourcing Projections: When to Reuse Aggregate State"
 description: Finding the right Aggregate Boundaries and understanding the role of state in Event Sourcing. Learn when to reuse aggregate state in your projections.
 author: Martin Dilger
 date: 2024-11-15

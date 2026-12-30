@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: The Future Doesn't Need Your Perfect Code
-description: A bold prediction - within 2 years, specifications will be the only thing we version control. Code will be generated on-demand. Tests will be ephemeral. Here's why this isn't science fiction.
+seo_title: "The Future of Coding: Specifications Instead of Code"
+description: "A bold prediction: within 2 years, specifications will be the only thing we version. Code is generated on demand and tests are ephemeral."
 author: Martin Dilger
 date: 2026-02-14
 category: Software Architecture & Design

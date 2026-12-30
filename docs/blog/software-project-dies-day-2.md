@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Your Software Project Dies on Day 2 - It's the Data That Kills You
-description: We learned to deal with messy code. But when you hit coupling in your data layer, that's where the cursing starts. Why AI-generated projects fail after the first iteration and how slice-based architecture prevents it.
+seo_title: "Why AI-Generated Projects Fail: Coupling in Your Data"
+description: "Messy code doesn't kill projects, coupling in the data layer does. Why AI-generated projects fail after the first iteration and how slices help."
 author: Martin Dilger
 date: 2026-03-06
 category: AI & Architecture

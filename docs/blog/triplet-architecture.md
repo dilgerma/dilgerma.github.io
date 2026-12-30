@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: The Triplet Architecture - Building Flexible, Agent-Enabled Systems
-description: Event Modeling, Vertical Slices, and Event Sourcing only pay off when used together. Why the Triplet Architecture keeps systems maintainable for years instead of months.
+seo_title: "Triplet Architecture: Event Modeling, Slices, Event Sourcing"
+description: "Event Modeling, Vertical Slices and Event Sourcing only pay off together. How the Triplet Architecture keeps systems maintainable for years."
 author: Martin Dilger
 date: 2026-07-26
 category: Event Modeling & Architecture

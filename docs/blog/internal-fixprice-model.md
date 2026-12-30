@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: The Internal Fix Price Model - Why Assuming the Risk Makes You a Better Developer
+seo_title: "Fixed-Price Software Projects: The Internal Fix Price Model"
 description: When you assume the risk in fixed-price projects, you become a better developer. Discover how this powerful approach transforms project thinking.
 author: Martin Dilger
 date: November 29, 2025

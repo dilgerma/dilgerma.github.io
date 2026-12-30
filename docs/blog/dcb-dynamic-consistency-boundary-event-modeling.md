@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: How Does DCB Affect Event Modeling?
-description: Dynamic Consistency Boundary (DCB) changes how we structure event streams - but it changes nothing about Event Modeling itself. Swimlanes become integration points, and tags are indices, not domain concepts.
+seo_title: "Dynamic Consistency Boundary (DCB) and Event Modeling"
+description: "Dynamic Consistency Boundary (DCB) changes how we structure event streams, but not Event Modeling itself. Why tags are indices, not domain concepts."
 author: Martin Dilger
 date: 2026-07-06
 category: Event Sourcing

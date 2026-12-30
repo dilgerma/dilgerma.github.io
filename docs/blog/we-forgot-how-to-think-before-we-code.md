@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: We Forgot How to Think Before We Code - AI Just Made That Impossible to Ignore
-description: Spec-Driven Development isn't a buzzword. It just means think before you code. Why AI didn't create the planning problem in software - it just made it impossible to hide.
+seo_title: "Spec-Driven Development: Think Before You Code"
+description: "Spec-Driven Development just means think before you code. AI didn't create the planning problem in software, it made it impossible to hide."
 author: Martin Dilger
 date: 2026-04-28
 category: AI & Architecture

@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: A Simple Guide to Spec-Driven Development
-description: What I've built is closer to a very disciplined, very tireless junior developer. The thinking still happens before the agent touches a single line. Here's exactly how spec-driven development works.
+seo_title: "Spec-Driven Development: A Simple Guide with AI Agents"
+description: "How spec-driven development works in practice: a blueprint architecture, the Event Model as source of truth, and AI agents that build overnight."
 author: Martin Dilger
 date: 2026-03-28
 category: AI & Architecture

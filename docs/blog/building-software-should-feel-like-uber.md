@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Building Software Should Feel Like Uber, Not Like Being the Mechanic
-description: We force the driver to become the engineer. Why the best systems hide their engine room behind an IKEA-manual-simple interface - two recipes are all there ever is, "change something" or "read something."
+seo_title: "Simple Software Design: Why It Should Feel Like Uber"
+description: "Why the best systems hide their engine room behind an IKEA-manual-simple interface with just two recipes: change something or read something."
 author: Martin Dilger
 date: 2026-06-24
 category: Event Modeling & Architecture

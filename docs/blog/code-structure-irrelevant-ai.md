@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Is Your Code Structure Irrelevant for AI? The Slice-Based Revolution
-description: How do you structure your codebase so an AI can read it? That's the wrong question. The right question is how do you make isolated capabilities accessible without requiring full comprehension of the system.
+seo_title: "How to Structure a Codebase for AI: Vertical Slices"
+description: "How do you structure a codebase so AI can read it? Wrong question. Why isolated slices beat asking AI to understand the whole system."
 author: Martin Dilger
 date: 2026-03-06
 category: AI & Architecture

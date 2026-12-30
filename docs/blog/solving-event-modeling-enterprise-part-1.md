@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "Solving Event Modeling for the Enterprise, Part 1: How It All Started"
-description: Event Modeling works beautifully as a planning tool - until the model grows and a whiteboard can't keep it alive anymore. The first part of a series on the boring, unglamorous problems that keep Event Modeling small.
+seo_title: "Event Modeling for the Enterprise: Why Whiteboards Fail"
+description: "Event Modeling works beautifully as a planning tool, until the model grows and a whiteboard can't keep it alive. Part 1 of the enterprise series."
 author: Martin Dilger
 date: 2026-09-12
 category: Event Modeling & Architecture

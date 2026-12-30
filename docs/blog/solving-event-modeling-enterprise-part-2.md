@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: "Solving Event Modeling for the Enterprise, Part 2: Mapping Event Models to Tasks and Tickets"
-description: Estimation is broken because engineers guess before they understand. Here's how Event Modeling replaces the guess with slices - small, independent units of work that map cleanly onto epics and tickets, and give honest, countable progress.
+seo_title: "Event Modeling and Jira: Mapping Slices to Epics and Tickets"
+description: "Estimation is broken because engineers guess before they understand. How slices map cleanly onto epics and tickets and give countable progress."
 author: Martin Dilger
 date: 2026-09-13
 category: Event Modeling & Planning

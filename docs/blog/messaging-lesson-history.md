@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: An important lesson in history
+seo_title: "Alan Kay on Messaging, Not Objects: A Lesson in OOP History"
 description: Messaging, not Objects - Alan Kay's wisdom and why Event Modeling follows this recipe to the letter. Learn from computing history's greatest insights.
 author: Martin Dilger
 date: November 29, 2025

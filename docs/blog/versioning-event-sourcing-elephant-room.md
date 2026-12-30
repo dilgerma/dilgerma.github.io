@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: "Versioning in Event Sourcing: The Elephant in the Room (And Why It's Not as Scary as You Think)"
+seo_title: "Event Versioning in Event Sourcing: Upcasters and Options"
 description: Versioning in Event Sourcing looks complex, but it's actually just giving you options to handle complexity that exists everywhere. Learn practical approaches.
 author: Martin Dilger
 date: November 2024

@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Event Modeling a Library System Step by Step
+seo_title: "Event Modeling Example: A Library System Step by Step"
 description: A complete example showing how to visualize and understand any system using Event Modeling - practical step-by-step guide with real examples.
 author: Martin Dilger
 date: November 29, 2025

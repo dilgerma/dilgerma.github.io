@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Hold My Beer Engineering - and Why the Map Matters More Than the Code
-description: I used to jump to a solution before the requirement was even finished. It felt like a superpower. It wasn't. It's your engineer's understanding that goes to production, not your business knowledge.
+seo_title: "Why Understanding Requirements Matters More Than Code"
+description: "Jumping to a solution before the requirement is finished feels like a superpower. It isn't: your engineer's understanding is what goes to production."
 author: Martin Dilger
 date: 2026-05-18
 category: Event Modeling & Process

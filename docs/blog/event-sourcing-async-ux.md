@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: The Question That Won't Go Away - Event Sourcing and User Experience
+seo_title: "Event Sourcing and UX: Handling Eventual Consistency"
 description: How to combine the asynchronous nature of Event Sourcing with good user experience - a systematic approach using four simple tricks.
 author: Martin Dilger
 date: December 22, 2025

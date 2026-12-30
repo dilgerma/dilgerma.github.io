@@ -79,6 +79,48 @@ featured_image: /assets/images/board_history.png
   <p class="lp-hero-sovereign">Your model, your keys, your data.<br>AI 100% under your control.</p>
 </section>
 
+<section class="lp-howto" id="requirements-book">
+  <div class="lp-howto-inner">
+    <span class="lp-badge">No process change</span>
+    <h2>Keep your agile process. Get a requirements book out of it.</h2>
+    <p class="lp-section-sub">Your team doesn't have to change how it works, and nobody has to learn Event Modeling first. Keep your user stories, refinements and sprints. In EM-Studio, your own AI agent turns them into an agile requirements book: one place that says what your system does, and that grows with every sprint.</p>
+    <div class="lp-story-steps lp-howto-steps">
+      <div class="lp-story-step">
+        <span class="lp-story-step-num">1</span>
+        <div>
+          <div class="lp-story-step-title">Start with the requirements you have</div>
+          <div class="lp-story-step-body">User stories, meeting notes, that old requirements document. Hand them to your AI agent as they are.</div>
+        </div>
+      </div>
+      <div class="lp-story-step">
+        <span class="lp-story-step-num">2</span>
+        <div>
+          <div class="lp-story-step-title">Your agent does the modeling</div>
+          <div class="lp-story-step-body">It puts every step of the process on one timeline and asks when something is missing. You answer questions about your business, not about a method.</div>
+        </div>
+      </div>
+      <div class="lp-story-step">
+        <span class="lp-story-step-num">3</span>
+        <div>
+          <div class="lp-story-step-title">Your team reads along and corrects</div>
+          <div class="lp-story-step-body">Screens, rules and real examples, in the order they happen. Product, business and engineering spot the gaps in refinement instead of in production.</div>
+        </div>
+      </div>
+      <div class="lp-story-step">
+        <span class="lp-story-step-num">4</span>
+        <div>
+          <div class="lp-story-step-title">You get your agile requirements book</div>
+          <div class="lp-story-step-body">One chapter per business process, readable from left to right. When a requirement changes, you change the chapter, and everyone reads the same version.</div>
+        </div>
+      </div>
+    </div>
+    <p class="lp-section-sub" style="margin-top:36px; margin-bottom:24px;">Want to go further? The same book is what AI agents build your software from. You decide if and when.</p>
+    <div class="lp-hero-ctas">
+      <a href="https://tidycal.com/1gj56y6/15-minute-meeting-3l2yeyn" class="lp-btn-primary" target="_blank" rel="noopener noreferrer">Bring your backlog to a free call</a>
+    </div>
+  </div>
+</section>
+
 <section class="lp-showcase">
   <div class="lp-showcase-inner">
     <span class="lp-badge">See It In Action</span>
@@ -155,6 +197,18 @@ featured_image: /assets/images/board_history.png
         <div class="lp-browser">
           <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/docs/building</span></div>
           <img src="{{ '/assets/images/system/build-kits.png' | relative_url }}" alt="Build kits for your tech stack" loading="lazy">
+        </div>
+      </div>
+      <div class="lp-showcase-item">
+        <div class="lp-showcase-copy">
+          <span class="lp-showcase-eyebrow">Build Kit Explorer</span>
+          <h3>See the code before you pick a stack</h3>
+          <p>One event model, next to the code each build kit turns it into. Click a sticky note to see its code, and switch between Node.js, Axon, Kurrent, Python, Go and more to compare.</p>
+          <a class="lp-showcase-more" href="https://app.eventmodelers.ai/explorer">Open the Build Kit Explorer →</a>
+        </div>
+        <div class="lp-browser">
+          <div class="lp-browser-bar"><span class="lp-browser-dots"><i></i><i></i><i></i></span><span class="lp-browser-url">app.eventmodelers.ai/explorer</span></div>
+          <img src="{{ '/assets/images/system/build-kit-explorer.png' | relative_url }}" alt="Build Kit Explorer: an event model next to the code a build kit writes for it" loading="lazy">
         </div>
       </div>
       <div class="lp-showcase-item">
@@ -703,7 +757,11 @@ featured_image: /assets/images/board_history.png
       </details>
       <details class="lp-faq-item">
         <summary>How does Event Modeling fit into our existing Agile process?</summary>
-        <p>Event Modeling replaces user stories as the primary specification format. You run a short modeling session before a sprint, extract slices from the model as work items, and use the model to drive both development and QA. It integrates naturally with Scrum, Kanban, and Shape Up without requiring a process overhaul.</p>
+        <p>You keep it. Scrum, Kanban or Shape Up, with your user stories, refinements and sprints: your requirements go in as they are, and your AI agent turns them into a model the whole team can read, your <a href="#requirements-book">agile requirements book</a>. If you want to, you can later plan with the slices of the model instead of separate tickets.</p>
+      </details>
+      <details class="lp-faq-item">
+        <summary>Does our team have to learn Event Modeling first?</summary>
+        <p>No. Your agent does the modeling, and your team reads the result: screens, rules and examples in the order they happen. If you want to model yourselves later, our <a href="{{ '/workshops' | relative_url }}">workshops</a> get you there.</p>
       </details>
       <details class="lp-faq-item">
         <summary>Which AI is EM-Studio using?</summary>

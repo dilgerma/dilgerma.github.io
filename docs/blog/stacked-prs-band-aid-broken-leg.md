@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Stacked-PRs are a band-aid on a broken leg
+seo_title: "Stacked PRs: Why They Don't Fix Your Code Review Problem"
 description: Stacked PRs don't fix the review problem - they mask deeper issues with coupling and feature slicing that teams need to address.
 author: Martin Dilger
 date: 2025-03-06

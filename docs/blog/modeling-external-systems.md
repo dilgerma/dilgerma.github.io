@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: How to Model External Systems with Event Modeling - Information Flow vs Implementation
+seo_title: "How to Model External Systems and APIs in Event Modeling"
 description: Should you model external systems? The answer depends on context. Learn about black boxes, API calls, and information flow in Event Modeling.
 author: Martin Dilger
 date: November 29, 2025

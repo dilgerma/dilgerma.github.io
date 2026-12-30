@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: 40 Practitioners, 2 Days, and the Future of Software Design - The First Event Modeling Conference
+seo_title: "Event Modeling Conference Munich: Recap of the First Event"
 description: Inside the first Event Modeling Conference in Munich where 40 practitioners challenged each other and accelerated learning through pattern recognition.
 author: Martin Dilger
 date: November 28, 2025

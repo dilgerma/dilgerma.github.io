@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: You Can't Argue with a Red Sticky Note - Making Knowledge Gaps Visible
+seo_title: "Red Sticky Notes: Make Knowledge Gaps Visible in Workshops"
 description: Red sticky notes aren't marking failures - they're marking discoveries. Learn how to make knowledge gaps visible and turn them into learning opportunities.
 author: Martin Dilger
 date: November 28, 2025

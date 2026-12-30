@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: The Furniture Store of Anti-Patterns - Spotting Overcomplicated Event Models
+seo_title: "Event Modeling Anti-Patterns: Spot Overcomplicated Models"
 description: Learn to spot overcomplicated event models from their shapes alone. Discover common anti-patterns and how to keep your models clean and effective.
 author: Martin Dilger
 date: November 28, 2025

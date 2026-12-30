@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: A Beautifully Simple Solution to Multi-Tenancy in Event Sourcing
-description: One forgotten WHERE clause and Customer A sees Customer B's invoices. Here's how we made tenant data leaks impossible using Row Level Security and Event Sourcing.
+seo_title: "Multi-Tenancy in Event Sourcing with Row Level Security"
+description: "One forgotten WHERE clause and Customer A sees Customer B's invoices. How Row Level Security makes tenant data leaks impossible in Event Sourcing."
 author: Martin Dilger
 date: 2026-02-01
 category: Event Sourcing

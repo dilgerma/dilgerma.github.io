@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Agentic UI - Building the UI from an Event Model
-description: The backend is a solved problem. The UI is the fun part - here's how the first UI-Build-Kit turns Screens, Focus Areas and Information Completeness in your Event Model into a real React frontend.
+seo_title: "Agentic UI: Generate a React Frontend from an Event Model"
+description: "How the first UI-Build-Kit turns Screens, Focus Areas and Information Completeness in your Event Model into a real React frontend."
 author: Martin Dilger
 date: 2026-09-06
 category: AI & Event Modeling

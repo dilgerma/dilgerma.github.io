@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: An Event-Sourced SaaS Story - 150+ Tables, Zero Joins, Almost Zero Operation Cost
-description: The system is a Monolith running on the JVM, built with a Team of 4, one deployable, 240 independent slices. 150+ tables. 90% AI-generated code. And our server just sits there, waiting for something to do.
+seo_title: "Event Sourcing in Production: A SaaS with Zero Joins"
+description: "An event-sourced SaaS on the JVM: a team of 4, one deployable, 240 independent slices, 150+ tables, zero joins and 90% AI-generated code."
 author: Martin Dilger
 date: 2026-02-01
 category: Event Sourcing

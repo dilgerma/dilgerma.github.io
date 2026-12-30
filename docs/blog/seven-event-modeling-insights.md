@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: 7 Insights I Learned Building Event Models Since 2021
+seo_title: "7 Event Modeling Tips from Building Real Systems"
 description: Practical tricks to help you build better Event Models - from hands-on experience modeling real systems since 2021. Learn from real-world insights.
 author: Martin Dilger
 date: November 2024

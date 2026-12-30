@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: When Event Sourcing Doesn't Make Sense (And How to Know the Difference)
+seo_title: "When Not to Use Event Sourcing (And How to Tell)"
 description: An event marks a business-relevant change. Not every data change is a business change. Learn when NOT to use event sourcing and make better decisions.
 author: Martin Dilger
 date: December 3, 2025

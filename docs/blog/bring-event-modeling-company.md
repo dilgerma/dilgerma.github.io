@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: How to Bring Event Modeling to Your Company - Start Small, Win Big
+seo_title: "How to Introduce Event Modeling in Your Company"
 description: Event Modeling isn't an "all or nothing" approach. Here's how to benefit from it even without massive upfront investment. Practical adoption strategies.
 author: Martin Dilger
 date: 2025-11-29
 category: Event Modeling & Team Adoption
 keywords: event modeling adoption, team adoption, change management, event modeling implementation, organizational change, event modeling training
-featured_image: /assets/images/blog/bring-event-modeling.png
+featured_image: /assets/images/blog/bring-event-modeling-company.png
 tags: [event-modeling, adoption, team-building, change-management, implementation]
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: The Day Event Sourcing Finally Made Sense (And Why It's Actually Simple)
+seo_title: "Event Sourcing Explained: Why It's Actually Simple"
 description: Event sourcing isn't complex - it's complete. Discover why it preserves information instead of hiding it and how simplicity emerges from completeness.
 author: Martin Dilger
 date: November 28, 2025

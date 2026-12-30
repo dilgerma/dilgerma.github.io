@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: I Still Feel the Urge to Reuse Code (Even Though I Know It's Wrong)
-description: After years of watching software projects slow to a crawl, I finally figured out what nobody wanted to admit - the real enemy isn't bad developers or changing requirements. It's coupling.
+seo_title: "Code Reuse and Coupling: The Hidden Cost of Shared Code"
+description: "The real enemy of software projects isn't bad developers or changing requirements, it's coupling. What reusing code really costs you over time."
 author: Martin Dilger
 date: January 14, 2026
 category: Architecture

@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Isn't That Just Waterfall? Why Event Modeling Slices Make Planning Flexible
-description: Event Modeling looks like upfront planning at first glance. It isn't waterfall - it fixes what agile never actually solved by breaking requirements into small, isolated slices instead of XXL user stories.
+seo_title: "Is Event Modeling Waterfall? Agile Planning with Slices"
+description: "Event Modeling looks like upfront planning, but it isn't waterfall. How small, isolated slices replace XXL user stories and keep planning flexible."
 author: Martin Dilger
 date: 2026-05-05
 category: Event Modeling & Planning

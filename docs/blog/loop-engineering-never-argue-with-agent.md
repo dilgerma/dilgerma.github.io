@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Loop Engineering - Or Why You Should Never Argue With an Agent
-description: Loop Engineering explained - why clearing context between iterations beats long, polluted conversations with AI agents, and how Event Modeling slices are the task list the loop needs.
+seo_title: "What Is Loop Engineering? Never Argue with an AI Agent"
+description: "Loop Engineering explained: why clearing context between iterations beats long conversations with AI agents, and how slices become the task list."
 author: Martin Dilger
 date: 2026-06-10
 category: AI & Architecture

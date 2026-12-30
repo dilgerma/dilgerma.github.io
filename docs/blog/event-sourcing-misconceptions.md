@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Event Sourcing Doesn't Mean Everything Must Be Event Sourced
+seo_title: "Event Sourcing Misconceptions: Not Everything Is an Event"
 description: Clearing up one of the biggest misconceptions about Event Sourcing. Learn why you don't need to event source everything and how to choose what to event source.
 author: Martin Dilger
 date: 2025-11-29

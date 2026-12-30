@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: The Missing Game Plan for AI
-description: Nobody has a real plan for AI - just fear of being left behind. If your architecture is broken, it doesn't matter how much money you throw at AI. Coupling is the arch enemy of AI agents.
+seo_title: "AI Strategy for Software Teams: Fix Coupling First"
+description: "Nobody has a real plan for AI, just fear of being left behind. Why coupling is the arch enemy of AI agents and money won't fix your architecture."
 author: Martin Dilger
 date: 2026-05-15
 category: AI & Architecture

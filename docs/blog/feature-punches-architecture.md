@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: This Feature Typically Punches Your Beautiful Architecture in the Mouth
-description: Learn how to handle unexpected features like templating that threaten to couple your entire system, and discover the solution that maintains clean architecture while delivering in hours.
+seo_title: "Templating Without Coupling: A CQRS Architecture Example"
+description: "Templating needs data from everywhere and threatens to couple your entire system. How to solve it with mini-slices and keep a clean architecture."
 author: Martin Dilger
 date: 2025-12-21
 category: Architecture

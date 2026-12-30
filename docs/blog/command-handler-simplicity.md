@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: How Simple Should a Command Handler Be?
+seo_title: "How Simple Should a Command Handler Be? Event Sourcing Tips"
 description: Understanding Command Handler simplicity, purity, and practical rules for structuring your Event Sourcing code. Learn best practices for command handlers.
 author: Martin Dilger
 date: 2024-11-20

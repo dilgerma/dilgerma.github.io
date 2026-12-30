@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: Why Your Legacy Modernization Plan Might Fail - Before You Write a Single Line of Code
-description: The roadmap isn't the problem. The invisible complexity underneath it is. Here's what actually happens when you start digging into legacy systems — and how AI changes the modernization game.
+seo_title: "Why Legacy Modernization Plans Fail Before You Start Coding"
+description: "The roadmap isn't the problem, the invisible complexity underneath it is. What happens when you dig into legacy systems, and how AI helps."
 author: Martin Dilger
 date: 2026-03-28
 category: Legacy Systems & Modernization

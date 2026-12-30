@@ -1,7 +1,8 @@
 ---
 layout: docs
 title: The Sane Way to Migrate Your Legacy Project Towards an Event-Driven Architecture
-description: Stop building on quicksand. Learn the Three-Source Truth Method for legacy migrations - extracting Event Models from requirements, business experts, and code to find the gaps before they find you.
+seo_title: "How to Migrate Legacy Systems to Event-Driven Architecture"
+description: "The Three-Source Truth Method for legacy migrations: extract Event Models from requirements, business experts and code to find the gaps early."
 author: Martin Dilger
 date: 2026-01-20
 category: Legacy Modernization

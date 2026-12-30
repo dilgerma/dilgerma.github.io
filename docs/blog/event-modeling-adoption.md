@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: Why Your Event Modeling Workshop Didn't Stick (And What Actually Works)
+seo_title: "Event Modeling Adoption: Why Workshops Don't Stick"
 description: Event Modeling fails at the breaks in your value chain. Discover why workshops don't stick and learn practical strategies for successful adoption.
 author: Martin Dilger
 date: November 28, 2025

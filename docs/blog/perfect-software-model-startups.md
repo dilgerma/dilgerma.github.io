@@ -1,12 +1,13 @@
 ---
 layout: docs
 title: The Perfect Software Model for Startups
+seo_title: "Software Development for Startups: Built for Change"
 description: Software development requires time and budget. Learn the perfect approach for startups facing dynamic business models and constant change.
 author: Martin Dilger
 date: October 2023
 category: Software Architecture & Startups
 keywords: startup software, software architecture, dynamic business models, startup development, agile architecture, event modeling, software ROI, startup technology, adaptive systems, lean development
-featured_image: /assets/images/blog/perfect-software-model-startups.png
+featured_image: /assets/images/blog/startups-banner.png
 tags: [startups, software-architecture, agile, event-modeling, dynamic-business, lean-development, adaptive-systems]
 ---
 

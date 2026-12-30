@@ -1,6 +1,7 @@
 ---
 layout: docs
 title: If You Can't Add Developers and Go Faster, Adding AI Agents Won't Work Either
+seo_title: "Brooks' Law and AI Agents: Why More Agents Won't Help"
 description: The future of software isn't about coding speed - it's about solving the coupling problem we've ignored for decades. Brooks' Law applies to AI agents too.
 author: Martin Dilger
 date: 2025-11-12
